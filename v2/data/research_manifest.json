@@ -1,50 +1,45 @@
 {
-  "as_of": "2026-11-26T11:03:05.332668+00:00",
+  "as_of": "2026-11-29T11:03:41.329922+00:00",
   "sources": [
     {
-      "name": "Bank of Korea: November decision",
-      "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?nttId=11067086&menuNo=400423&relate=Y&depth=400423&programType=newsDataEng",
-      "note": ""
+      "name": "OPEC: ministerial calendar",
+      "url": "https://www.opec.org/pr-detail/605-7-june-2026.html",
+      "note": "42nd meeting, Nov 29."
     },
     {
-      "name": "NYSE trading calendar",
-      "url": "https://www.nyse.com/markets/hours-calendars",
-      "note": ""
+      "name": "OPEC: seven producers",
+      "url": "https://opec.org/pr-detail/620-1-november-2026.html",
+      "note": "Prior policy for December."
     },
     {
-      "name": "Federal Reserve holiday release schedule",
-      "url": "https://www.federalreserve.gov/newsevents/2026-november.htm",
-      "note": ""
+      "name": "Adobe: holiday actuals",
+      "url": "https://www.adobe.com/experience-cloud/digital-insights/holiday-shopping-report.html",
+      "note": "Full-day actual and Monday forecast."
     },
     {
-      "name": "New York Fed economic calendar",
+      "name": "Reuters: preliminary Friday reading",
+      "url": "https://www.tbsnews.net/worldbiz/usa/us-shoppers-confront-uphill-battle-black-friday-discount-quest-1616146",
+      "note": "Partial day through 6:30 p.m. ET."
+    },
+    {
+      "name": "New York Fed calendar",
       "url": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "note": ""
+      "note": "Monday survey."
     },
     {
-      "name": "BEA: GDP, second estimate",
-      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "note": ""
+      "name": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/newsevents/2026-november.htm",
+      "note": "No Sunday release."
     },
     {
-      "name": "BEA: October income and outlays",
-      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-October-2026",
-      "note": ""
+      "name": "Census calendar",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "note": "No Sunday indicator."
     },
     {
-      "name": "USTR: proposed duties",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
-      "note": ""
-    },
-    {
-      "name": "FinVolution: issuer event calendar",
-      "url": "https://ir.finvgroup.com/news-events/events",
-      "note": ""
-    },
-    {
-      "name": "FOMC: current target range",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-      "note": ""
+      "name": "FOMC implementation note",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261028a1.pdf",
+      "note": "3.75% to 4.00% target band."
     }
   ]
 }

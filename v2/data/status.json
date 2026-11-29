@@ -1,117 +1,117 @@
 {
-  "build_started": "2026-11-26T11:03:05.332668+00:00",
-  "edition": "Thanksgiving",
+  "build_started": "2026-11-29T11:03:41.329922+00:00",
+  "edition": "Sunday",
   "degraded_count": 0,
   "fields": [
     {
       "field": "ES",
       "status": "CLOSED",
-      "reason": "Holiday snapshot 10:50 UTC vs prior settlement"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "NQ",
       "status": "CLOSED",
-      "reason": "Holiday snapshot 10:50 UTC vs prior settlement"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "YM",
       "status": "CLOSED",
-      "reason": "Holiday snapshot 10:50 UTC vs prior settlement"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "RTY",
       "status": "CLOSED",
-      "reason": "Holiday snapshot 10:50 UTC vs prior settlement"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "DXY",
       "status": "CLOSED",
-      "reason": "Holiday snapshot 10:50 UTC vs prior settlement"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "WTI",
       "status": "CLOSED",
-      "reason": "Holiday snapshot 11:00 UTC vs prior settlement"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "BRENT",
       "status": "CLOSED",
-      "reason": "Holiday snapshot 10:50 UTC vs prior settlement"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "GOLD",
       "status": "CLOSED",
-      "reason": "Holiday snapshot 10:50 UTC vs prior settlement"
-    },
-    {
-      "field": "EURJPY",
-      "status": "CLOSED",
-      "reason": "Holiday spot vs Nov 25 Polygon UTC close"
-    },
-    {
-      "field": "AUDJPY",
-      "status": "CLOSED",
-      "reason": "Holiday spot vs Nov 25 Polygon UTC close"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "TLT",
       "status": "CLOSED",
-      "reason": "Nov 25 cash close"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "SHY",
       "status": "CLOSED",
-      "reason": "Nov 25 cash close"
+      "reason": "Friday session; no Sunday morning trade"
     },
     {
       "field": "SPX",
       "status": "CLOSED",
-      "reason": "Nov 25 cash close vs Nov 24"
+      "reason": "Friday cash close; no weekend equity session"
     },
     {
       "field": "NDX",
       "status": "CLOSED",
-      "reason": "Nov 25 cash close vs Nov 24"
+      "reason": "Friday cash close; no weekend equity session"
     },
     {
       "field": "DJI",
       "status": "CLOSED",
-      "reason": "Nov 25 cash close vs Nov 24"
-    },
-    {
-      "field": "VIX",
-      "status": "CLOSED",
-      "reason": "Nov 25 cash close vs Nov 24"
+      "reason": "Friday cash close; no weekend equity session"
     },
     {
       "field": "SOX",
       "status": "CLOSED",
-      "reason": "Nov 25 cash close vs Nov 24"
+      "reason": "Friday cash close; no weekend equity session"
+    },
+    {
+      "field": "VIX",
+      "status": "CLOSED",
+      "reason": "Friday cash close; no weekend equity session"
+    },
+    {
+      "field": "EURJPY",
+      "status": "CLOSED",
+      "reason": "Friday UTC FX close"
+    },
+    {
+      "field": "AUDJPY",
+      "status": "CLOSED",
+      "reason": "Friday UTC FX close"
     },
     {
       "field": "BTC",
       "status": "CLOSED",
-      "reason": "Nov 25 completed UTC day; not spot"
+      "reason": "Saturday completed UTC day, not Sunday spot"
     },
     {
       "field": "US2Y",
       "status": "CLOSED",
-      "reason": "Nov 24 official observation; not holiday trading"
+      "reason": "Nov 25 official yield, not a weekend quote"
     },
     {
       "field": "US5Y",
       "status": "CLOSED",
-      "reason": "Nov 24 official observation; not holiday trading"
+      "reason": "Nov 25 official yield, not a weekend quote"
     },
     {
       "field": "US10Y",
       "status": "CLOSED",
-      "reason": "Nov 24 official observation; not holiday trading"
+      "reason": "Nov 25 official yield, not a weekend quote"
     },
     {
       "field": "US30Y",
       "status": "CLOSED",
-      "reason": "Nov 24 official observation; not holiday trading"
+      "reason": "Nov 25 official yield, not a weekend quote"
     }
   ]
 }

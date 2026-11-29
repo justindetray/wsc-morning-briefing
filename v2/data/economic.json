@@ -1,46 +1,35 @@
 {
-  "status": "CLOSED",
-  "as_of": "2026-11-26",
+  "as_of": "2026-11-29",
   "items": [
     {
       "label": "2-year Treasury",
-      "value": "4.63%",
-      "note": "H.15, Nov 24"
+      "value": "4.61%",
+      "note": "Nov 25 official H.15 observation"
     },
     {
       "label": "5-year Treasury",
-      "value": "4.69%",
-      "note": "H.15, Nov 24"
+      "value": "4.65%",
+      "note": "Nov 25 official H.15 observation"
     },
     {
       "label": "10-year Treasury",
-      "value": "4.91%",
-      "note": "H.15, Nov 24"
+      "value": "4.85%",
+      "note": "Nov 25 official H.15 observation"
     },
     {
       "label": "30-year Treasury",
-      "value": "5.30%",
-      "note": "H.15, Nov 24"
+      "value": "5.24%",
+      "note": "Nov 25 official H.15 observation"
     },
     {
-      "label": "Real GDP",
-      "value": "+4.3%",
-      "note": "Q3 second estimate, annualized"
+      "label": "Black Friday online sales",
+      "value": "$13.1 billion",
+      "note": "Adobe full-day U.S. actual; +11.1% year over year"
     },
     {
-      "label": "Core PCE inflation",
-      "value": "+3.3%",
-      "note": "October, year over year"
-    },
-    {
-      "label": "Headline PCE inflation",
-      "value": "+3.8%",
-      "note": "October, year over year"
-    },
-    {
-      "label": "Korean base rate",
-      "value": "3.25%",
-      "note": "Nov 26 decision"
+      "label": "Cyber Monday online sales",
+      "value": "$15.1 billion",
+      "note": "Adobe forecast, not an actual"
     }
   ]
 }
