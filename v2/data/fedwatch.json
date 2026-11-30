@@ -1,11 +1,7 @@
 {
   "status": "LIVE",
   "as_of": "2026-11-27",
-  "reason": "Verified Friday settlement; no Saturday update scheduled.",
-  "current_band_bps": [
-    375,
-    400
-  ],
+  "reason": "Validated Friday settlement; no intervening settlement",
   "meetings": [
     {
       "meetingDt": "2026-12-09",
@@ -47,5 +43,9 @@
       "hike_75": 0.416956,
       "hike_100": 0.110975
     }
+  ],
+  "current_band_bps": [
+    375,
+    400
   ]
 }

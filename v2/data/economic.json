@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "items": [
     {
       "label": "2-year Treasury",
@@ -22,14 +22,14 @@
       "note": "Nov 25 official H.15 observation"
     },
     {
-      "label": "Black Friday online sales",
+      "label": "Black Friday online spending",
       "value": "$13.1 billion",
-      "note": "Adobe full-day U.S. actual; +11.1% year over year"
+      "note": "Adobe actual, +11.1% year over year"
     },
     {
-      "label": "Cyber Monday online sales",
+      "label": "Cyber Monday online spending",
       "value": "$15.1 billion",
-      "note": "Adobe forecast, not an actual"
+      "note": "Adobe forecast only"
     }
   ]
 }

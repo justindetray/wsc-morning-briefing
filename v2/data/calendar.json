@@ -1,20 +1,65 @@
 {
-  "last_curated": "2026-11-29",
+  "last_curated": "2026-11-30",
   "macro": [
     {
-      "date": "2026-11-29",
-      "time_et": "Time not confirmed",
-      "event": "42nd OPEC and non-OPEC ministerial meeting",
-      "note": "OPEC confirms the date, not a decision or release time",
-      "importance": "high"
+      "date": "2026-11-30",
+      "time_et": "09:45",
+      "event": "MNI Chicago Business Barometer",
+      "note": "Public release",
+      "importance": "medium"
     },
     {
       "date": "2026-11-30",
       "time_et": "10:30",
       "event": "Dallas Fed manufacturing survey",
-      "note": "Eastern time",
-      "importance": "high"
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-11-30",
+      "time_et": "11:30",
+      "event": "Treasury 13- and 26-week bill auctions",
+      "note": "Competitive bidding closes",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-11-30",
+      "time_et": "13:00",
+      "event": "Fed commercial paper",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-11-30",
+      "time_et": "16:15",
+      "event": "Fed H.10 and H.15",
+      "note": "Foreign exchange and selected interest rates",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-04",
+      "time_et": "08:30",
+      "event": "November employment report",
+      "note": "Bureau of Labor Statistics",
+      "importance": "medium"
     }
   ],
-  "earnings": []
+  "earnings": [
+    {
+      "ticker": "CHA",
+      "name": "Chagee",
+      "date": "2026-11-30",
+      "time_et": "BMO",
+      "session": "pre-market",
+      "note": "Conference call 07:00 ET"
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "date": "2026-11-30",
+      "time_et": "AMC",
+      "session": "after-close",
+      "note": "Conference call 17:00 ET"
+    }
+  ]
 }
