@@ -1,65 +1,80 @@
 {
-  "last_curated": "2026-11-30",
+  "last_curated": "2026-12-03",
   "macro": [
     {
-      "date": "2026-11-30",
-      "time_et": "09:45",
-      "event": "MNI Chicago Business Barometer",
-      "note": "Public release",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-11-30",
-      "time_et": "10:30",
-      "event": "Dallas Fed manufacturing survey",
+      "date": "2026-12-03",
+      "time_et": "08:30",
+      "event": "Initial unemployment claims",
       "note": "",
       "importance": "medium"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-03",
+      "time_et": "10:00",
+      "event": "ISM services survey",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-03",
+      "time_et": "10:00",
+      "event": "Manufacturers\u2019 shipments, inventories and orders",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-03",
       "time_et": "11:30",
-      "event": "Treasury 13- and 26-week bill auctions",
-      "note": "Competitive bidding closes",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-11-30",
-      "time_et": "13:00",
-      "event": "Fed commercial paper",
+      "event": "Weekly Economic Index",
       "note": "",
       "importance": "medium"
     },
     {
-      "date": "2026-11-30",
-      "time_et": "16:15",
-      "event": "Fed H.10 and H.15",
-      "note": "Foreign exchange and selected interest rates",
+      "date": "2026-12-03",
+      "time_et": "11:30",
+      "event": "Treasury 4- and 8-week bills: competitive bidding closes",
+      "note": "",
       "importance": "medium"
     },
     {
       "date": "2026-12-04",
       "time_et": "08:30",
       "event": "November employment report",
-      "note": "Bureau of Labor Statistics",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-04",
+      "time_et": "10:00",
+      "event": "Preliminary Michigan consumer survey",
+      "note": "",
       "importance": "medium"
     }
   ],
   "earnings": [
     {
-      "ticker": "CHA",
-      "name": "Chagee",
-      "date": "2026-11-30",
-      "time_et": "BMO",
+      "date": "2026-12-03",
+      "name": "Kroger",
+      "ticker": "KR",
       "session": "pre-market",
-      "note": "Conference call 07:00 ET"
+      "time_et": "BMO",
+      "note": "Selected earnings"
     },
     {
-      "ticker": "RBRK",
-      "name": "Rubrik",
-      "date": "2026-11-30",
-      "time_et": "AMC",
+      "date": "2026-12-03",
+      "name": "Dollar General",
+      "ticker": "DG",
+      "session": "pre-market",
+      "time_et": "BMO",
+      "note": "Selected earnings"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Ulta Beauty",
+      "ticker": "ULTA",
       "session": "after-close",
-      "note": "Conference call 17:00 ET"
+      "time_et": "AMC",
+      "note": "Selected earnings"
     }
   ]
 }

@@ -1,60 +1,40 @@
 {
-  "as_of": "2026-11-30T11:04:24.143636+00:00",
+  "as_of": "2026-12-03T11:03:53.103061+00:00",
   "sources": [
     {
-      "name": "OPEC: Sunday decision",
-      "url": "https://www.opec.org/pr-detail/628-29-november-2026.html",
-      "note": "Capacity assessment and next decision."
+      "name": "Salesforce: quarterly results",
+      "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/",
+      "note": ""
     },
     {
-      "name": "Associated Press: Asian markets",
-      "url": "https://apnews.com/article/8957deb2d799308d1aeada9f4f2dd158",
-      "note": "Overnight reporting."
+      "name": "Snowflake: quarterly results",
+      "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027/default.aspx",
+      "note": ""
     },
     {
-      "name": "MNI: Chicago PMI calendar",
-      "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar",
-      "note": "Public release time."
+      "name": "ADP: November employment",
+      "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+      "note": ""
     },
     {
-      "name": "New York Fed calendar",
-      "url": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "note": "Dallas Fed survey."
+      "name": "New York Fed: economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "note": ""
     },
     {
-      "name": "Federal Reserve calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-november.htm",
-      "note": "Board releases."
+      "name": "Treasury: announced auctions",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json",
+      "note": ""
     },
     {
-      "name": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
-      "note": "Friday employment report."
+      "name": "Federal Reserve: policy band",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+      "note": ""
     },
     {
-      "name": "Chagee investor relations",
-      "url": "https://investor.chagee.com/news-releases/news-release-details/chagee-announce-third-quarter-2026-financial-results-november-30",
-      "note": "Premarket results."
-    },
-    {
-      "name": "Rubrik investor relations",
-      "url": "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-to-Report-Third-Quarter-Fiscal-2027-Financial-Results-on-November-30-2026/default.aspx",
-      "note": "After-close results."
-    },
-    {
-      "name": "Adobe: holiday spending",
-      "url": "https://www.adobe.com/experience-cloud/digital-insights/holiday-shopping-report.html",
-      "note": "Friday actual and Monday forecast."
-    },
-    {
-      "name": "FOMC target band",
-      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261028a1.pdf",
-      "note": "Implementation note."
-    },
-    {
-      "name": "TreasuryDirect: upcoming auctions",
-      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json",
-      "note": "Nov 30 competitive bidding deadlines."
+      "name": "Reuters: early Asian trading",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+      "note": ""
     }
   ]
 }

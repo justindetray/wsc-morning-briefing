@@ -1,51 +1,46 @@
 {
   "status": "LIVE",
-  "as_of": "2026-11-27",
-  "reason": "Validated Friday settlement; no intervening settlement",
+  "as_of": "2026-12-02",
   "meetings": [
     {
       "meetingDt": "2026-12-09",
-      "reportingDt": "2026-11-27",
-      "hold": 0.002963,
-      "cumulative_hike": 0.997037,
-      "hike_25": 0.997037,
-      "hike_50": 0,
+      "reportingDt": "2026-12-02",
+      "hold": 0,
+      "cumulative_hike": 1.0,
+      "hike_25": 0.927778,
+      "hike_50": 0.072222,
       "hike_75": 0,
       "hike_100": 0
     },
     {
       "meetingDt": "2027-01-27",
-      "reportingDt": "2026-11-27",
-      "hold": 0.001058,
-      "cumulative_hike": 0.998942,
-      "hike_25": 0.357884,
-      "hike_50": 0.641058,
-      "hike_75": 0,
+      "reportingDt": "2026-12-02",
+      "hold": 0,
+      "cumulative_hike": 0.9999990000000001,
+      "hike_25": 0.224728,
+      "hike_50": 0.720543,
+      "hike_75": 0.054728,
       "hike_100": 0
     },
     {
       "meetingDt": "2027-03-17",
-      "reportingDt": "2026-11-27",
-      "hold": 0.0004,
-      "cumulative_hike": 0.9996,
-      "hike_25": 0.136142,
-      "hike_50": 0.465086,
-      "hike_75": 0.398372,
-      "hike_100": 0
+      "reportingDt": "2026-12-02",
+      "hold": 0,
+      "cumulative_hike": 1.0,
+      "hike_25": 0.059393,
+      "hike_50": 0.355765,
+      "hike_75": 0.544578,
+      "hike_100": 0.040264
     },
     {
       "meetingDt": "2027-04-28",
-      "reportingDt": "2026-11-27",
-      "hold": 0.000289,
-      "cumulative_hike": 0.99971,
-      "hike_25": 0.098328,
-      "hike_50": 0.373451,
-      "hike_75": 0.416956,
-      "hike_100": 0.110975
+      "reportingDt": "2026-12-02",
+      "hold": 0,
+      "cumulative_hike": 1.000001,
+      "hike_25": 0.037757,
+      "hike_50": 0.247801,
+      "hike_75": 0.475796,
+      "hike_100": 0.223979
     }
-  ],
-  "current_band_bps": [
-    375,
-    400
   ]
 }
