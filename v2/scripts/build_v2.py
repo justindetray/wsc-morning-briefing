@@ -308,7 +308,7 @@ def render_overnight(overnight):
 # ---------- FedWatch table ----------
 
 def render_fedwatch(fw):
-    if not fw or fw.get("status") != "LIVE":
+    if not fw or fw.get("status") not in ("LIVE", "CLOSED"):
         reason = (fw or {}).get("reason", "unavailable")
         return f'<div class="fw-dead">FedWatch unavailable: {html_mod.escape(reason)}</div>'
     meetings = fw.get("meetings", [])
@@ -427,7 +427,7 @@ def render_degraded_banner(tape, fedwatch, economic, calendar):
     for k, v in tape.items():
         if v.get("status") not in ("LIVE", "CLOSED"):
             fails.append(f"{k} ({v.get('reason','?')})")
-    if fedwatch and fedwatch.get("status") != "LIVE":
+    if fedwatch and fedwatch.get("status") not in ("LIVE", "CLOSED"):
         fails.append(f"FedWatch ({fedwatch.get('reason','?')})")
     if not fails:
         return ""
