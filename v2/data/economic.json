@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "items": [
     {
-      "label": "2-year Treasury",
-      "value": "4.84%",
-      "note": "Dec 1 H.15 observation, not Thursday trading"
+      "label": "Payrolls",
+      "value": "-6,000",
+      "note": "November; October revised to +144,000"
     },
     {
-      "label": "5-year Treasury",
-      "value": "4.89%",
-      "note": "Dec 1 H.15 observation, not Thursday trading"
+      "label": "Unemployment",
+      "value": "4.0%",
+      "note": "November household survey"
+    },
+    {
+      "label": "Hourly earnings",
+      "value": "$38.10",
+      "note": "Up 0.2% in November; up 3.0% year over year"
+    },
+    {
+      "label": "Payroll revisions",
+      "value": "-78,000",
+      "note": "Combined revisions to September and October"
     },
     {
       "label": "10-year Treasury",
-      "value": "5.06%",
-      "note": "Dec 1 H.15 observation, not Thursday trading"
+      "value": "5.08%",
+      "note": "December 3 official observation, not Friday trading"
     },
     {
-      "label": "30-year Treasury",
-      "value": "5.41%",
-      "note": "Dec 1 H.15 observation, not Thursday trading"
-    },
-    {
-      "label": "Private payrolls",
-      "value": "+76,000",
-      "note": "November ADP estimate; October revised to +67,000"
-    },
-    {
-      "label": "Base pay growth",
-      "value": "3.3%",
-      "note": "ADP, November, all workers, year over year"
+      "label": "2s10s spread",
+      "value": "22 bp",
+      "note": "December 3; 10-year less 2-year"
     }
   ]
 }

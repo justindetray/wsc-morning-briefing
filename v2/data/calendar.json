@@ -1,80 +1,21 @@
 {
-  "last_curated": "2026-12-03",
+  "last_curated": "2026-12-05",
   "macro": [
     {
-      "date": "2026-12-03",
-      "time_et": "08:30",
-      "event": "Initial unemployment claims",
-      "note": "",
-      "importance": "medium"
+      "date": "2026-12-07",
+      "time_et": "11:00",
+      "event": "New York Fed Survey of Consumer Expectations"
     },
     {
-      "date": "2026-12-03",
-      "time_et": "10:00",
-      "event": "ISM services survey",
-      "note": "",
-      "importance": "medium"
+      "date": "2026-12-07",
+      "time_et": "15:00",
+      "event": "Federal Reserve consumer credit"
     },
     {
-      "date": "2026-12-03",
-      "time_et": "10:00",
-      "event": "Manufacturers\u2019 shipments, inventories and orders",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-03",
-      "time_et": "11:30",
-      "event": "Weekly Economic Index",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-03",
-      "time_et": "11:30",
-      "event": "Treasury 4- and 8-week bills: competitive bidding closes",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "time_et": "08:30",
-      "event": "November employment report",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-04",
-      "time_et": "10:00",
-      "event": "Preliminary Michigan consumer survey",
-      "note": "",
-      "importance": "medium"
+      "date": "2026-12-09",
+      "time_et": "14:00",
+      "event": "FOMC rate decision"
     }
   ],
-  "earnings": [
-    {
-      "date": "2026-12-03",
-      "name": "Kroger",
-      "ticker": "KR",
-      "session": "pre-market",
-      "time_et": "BMO",
-      "note": "Selected earnings"
-    },
-    {
-      "date": "2026-12-03",
-      "name": "Dollar General",
-      "ticker": "DG",
-      "session": "pre-market",
-      "time_et": "BMO",
-      "note": "Selected earnings"
-    },
-    {
-      "date": "2026-12-03",
-      "name": "Ulta Beauty",
-      "ticker": "ULTA",
-      "session": "after-close",
-      "time_et": "AMC",
-      "note": "Selected earnings"
-    }
-  ]
+  "earnings": []
 }

@@ -1,46 +1,46 @@
 {
-  "status": "LIVE",
-  "as_of": "2026-12-02",
+  "status": "CLOSED",
+  "as_of": "2026-12-04",
   "meetings": [
     {
       "meetingDt": "2026-12-09",
-      "reportingDt": "2026-12-02",
+      "reportingDt": "2026-12-04",
       "hold": 0,
       "cumulative_hike": 1.0,
-      "hike_25": 0.927778,
-      "hike_50": 0.072222,
+      "hike_25": 0.952963,
+      "hike_50": 0.047037,
       "hike_75": 0,
       "hike_100": 0
     },
     {
       "meetingDt": "2027-01-27",
-      "reportingDt": "2026-12-02",
+      "reportingDt": "2026-12-04",
       "hold": 0,
-      "cumulative_hike": 0.9999990000000001,
-      "hike_25": 0.224728,
-      "hike_50": 0.720543,
-      "hike_75": 0.054728,
+      "cumulative_hike": 1.0,
+      "hike_25": 0.340243,
+      "hike_50": 0.629514,
+      "hike_75": 0.030243,
       "hike_100": 0
     },
     {
       "meetingDt": "2027-03-17",
-      "reportingDt": "2026-12-02",
+      "reportingDt": "2026-12-04",
       "hold": 0,
       "cumulative_hike": 1.0,
-      "hike_25": 0.059393,
-      "hike_50": 0.355765,
-      "hike_75": 0.544578,
-      "hike_100": 0.040264
+      "hike_25": 0.109364,
+      "hike_50": 0.433223,
+      "hike_75": 0.436891,
+      "hike_100": 0.020522
     },
     {
       "meetingDt": "2027-04-28",
-      "reportingDt": "2026-12-02",
+      "reportingDt": "2026-12-04",
       "hold": 0,
-      "cumulative_hike": 1.000001,
-      "hike_25": 0.037757,
-      "hike_50": 0.247801,
-      "hike_75": 0.475796,
-      "hike_100": 0.223979
+      "cumulative_hike": 0.999999,
+      "hike_25": 0.074211,
+      "hike_50": 0.329125,
+      "hike_75": 0.435712,
+      "hike_100": 0.154355
     }
   ]
 }

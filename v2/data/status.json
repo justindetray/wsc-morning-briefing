@@ -1,122 +1,117 @@
 {
-  "build_started": "2026-12-03T11:03:53.103061+00:00",
-  "edition": "Thursday premarket",
+  "build_started": "2026-12-05T11:03:34.797962+00:00",
+  "edition": "Saturday weekend edition",
   "degraded_count": 0,
   "fields": [
     {
       "field": "ES",
-      "status": "LIVE",
-      "reason": "Thursday futures vs prior settlement"
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
     },
     {
       "field": "NQ",
-      "status": "LIVE",
-      "reason": "Thursday futures vs prior settlement"
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
     },
     {
       "field": "YM",
-      "status": "LIVE",
-      "reason": "Thursday futures vs prior settlement"
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
     },
     {
       "field": "RTY",
-      "status": "LIVE",
-      "reason": "Thursday futures vs prior settlement"
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
     },
     {
       "field": "DXY",
-      "status": "LIVE",
-      "reason": "Thursday futures vs prior settlement"
-    },
-    {
-      "field": "GOLD",
-      "status": "LIVE",
-      "reason": "Thursday futures vs prior settlement"
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
     },
     {
       "field": "WTI",
-      "status": "LIVE",
-      "reason": "Thursday futures vs prior settlement"
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
     },
     {
       "field": "BRENT",
-      "status": "LIVE",
-      "reason": "Thursday futures vs prior settlement"
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
     },
     {
-      "field": "EURJPY",
-      "status": "LIVE",
-      "reason": "Thursday spot vs Wednesday UTC close"
-    },
-    {
-      "field": "AUDJPY",
-      "status": "LIVE",
-      "reason": "Thursday spot vs Wednesday UTC close"
+      "field": "GOLD",
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
     },
     {
       "field": "TLT",
       "status": "CLOSED",
-      "reason": "Wednesday regular close"
+      "reason": "Friday session, last available quote"
     },
     {
       "field": "SHY",
       "status": "CLOSED",
-      "reason": "Wednesday regular close"
+      "reason": "Friday session, last available quote"
+    },
+    {
+      "field": "EURJPY",
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
+    },
+    {
+      "field": "AUDJPY",
+      "status": "CLOSED",
+      "reason": "Friday session, last available quote"
     },
     {
       "field": "SPX",
       "status": "CLOSED",
-      "reason": "Wednesday regular close vs Tuesday"
+      "reason": "Dec 4 cash session"
     },
     {
       "field": "NDX",
       "status": "CLOSED",
-      "reason": "Wednesday regular close vs Tuesday"
+      "reason": "Dec 4 cash session"
     },
     {
       "field": "DJI",
       "status": "CLOSED",
-      "reason": "Wednesday regular close vs Tuesday"
+      "reason": "Dec 4 cash session"
     },
     {
       "field": "SOX",
       "status": "CLOSED",
-      "reason": "Wednesday regular close vs Tuesday"
+      "reason": "Dec 4 cash session"
     },
     {
       "field": "VIX",
       "status": "CLOSED",
-      "reason": "Wednesday regular close vs Tuesday"
+      "reason": "Dec 4 cash session"
     },
     {
       "field": "BTC",
       "status": "CLOSED",
-      "reason": "Wednesday UTC bar, not spot"
+      "reason": "Dec 4 completed UTC day; not live spot"
     },
     {
       "field": "US2Y",
       "status": "CLOSED",
-      "reason": "Dec 1 official observation; not current trading"
+      "reason": "Dec 3 official daily CMT, not an overnight yield"
     },
     {
       "field": "US5Y",
       "status": "CLOSED",
-      "reason": "Dec 1 official observation; not current trading"
+      "reason": "Dec 3 official daily CMT, not an overnight yield"
     },
     {
       "field": "US10Y",
       "status": "CLOSED",
-      "reason": "Dec 1 official observation; not current trading"
+      "reason": "Dec 3 official daily CMT, not an overnight yield"
     },
     {
       "field": "US30Y",
       "status": "CLOSED",
-      "reason": "Dec 1 official observation; not current trading"
-    },
-    {
-      "field": "FedWatch",
-      "status": "LIVE",
-      "reason": "Four Dec 2 forecasts advanced"
+      "reason": "Dec 3 official daily CMT, not an overnight yield"
     }
   ]
 }
