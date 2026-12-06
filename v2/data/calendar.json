@@ -1,20 +1,35 @@
 {
-  "last_curated": "2026-12-05",
+  "last_curated": "2026-12-06",
   "macro": [
     {
       "date": "2026-12-07",
       "time_et": "11:00",
-      "event": "New York Fed Survey of Consumer Expectations"
+      "event": "New York Fed Survey of Consumer Expectations",
+      "importance": "medium"
     },
     {
       "date": "2026-12-07",
       "time_et": "15:00",
-      "event": "Federal Reserve consumer credit"
+      "event": "Federal Reserve consumer credit",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "08:30",
+      "event": "Revised productivity and costs",
+      "importance": "medium"
     },
     {
       "date": "2026-12-09",
       "time_et": "14:00",
-      "event": "FOMC rate decision"
+      "event": "FOMC rate decision",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-09",
+      "time_et": "14:30",
+      "event": "FOMC press conference",
+      "importance": "high"
     }
   ],
   "earnings": []

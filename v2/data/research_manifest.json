@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-05T11:03:34.797962+00:00",
+  "as_of": "2026-12-06T11:03:40.798445+00:00",
   "sources": [
     {
-      "name": "Polygon Bitcoin aggregates",
-      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev",
+      "name": "Joint statement from Anthropic and OpenAI",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "note": ""
     },
     {
-      "name": "S&P Dow Jones Indices announcement",
-      "url": "https://www.prnewswire.com/news-releases/cheniere-energy-and-roivant-sciences-set-to-join-sp-500-others-to-join-sp-midcap-400-and-sp-smallcap-600-302958354.html",
+      "name": "Barrick: Reko Diq update",
+      "url": "https://www.barrick.com/English/news/news-details/2026/barrick-confirms-fatalities-following-attack-at-reko-diq/default.aspx",
+      "note": ""
+    },
+    {
+      "name": "Polygon Bitcoin daily bar",
+      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev",
       "note": ""
     },
     {
       "name": "BLS employment report",
       "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "note": ""
-    },
-    {
-      "name": "NSA joint statement",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
       "note": ""
     },
     {

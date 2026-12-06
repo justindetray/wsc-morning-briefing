@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "items": [
     {
       "label": "Payrolls",
       "value": "-6,000",
-      "note": "November; October revised to +144,000"
+      "note": "November BLS report, issued December 4"
     },
     {
       "label": "Unemployment",
@@ -12,24 +12,34 @@
       "note": "November household survey"
     },
     {
-      "label": "Hourly earnings",
-      "value": "$38.10",
-      "note": "Up 0.2% in November; up 3.0% year over year"
-    },
-    {
       "label": "Payroll revisions",
       "value": "-78,000",
-      "note": "Combined revisions to September and October"
+      "note": "September and October combined"
+    },
+    {
+      "label": "October jobs gain",
+      "value": "+144,000",
+      "note": "Revised from +165,000"
+    },
+    {
+      "label": "2-year Treasury",
+      "value": "4.86%",
+      "note": "December 3 official observation"
+    },
+    {
+      "label": "5-year Treasury",
+      "value": "4.92%",
+      "note": "December 3 official observation"
     },
     {
       "label": "10-year Treasury",
       "value": "5.08%",
-      "note": "December 3 official observation, not Friday trading"
+      "note": "December 3 official observation"
     },
     {
-      "label": "2s10s spread",
-      "value": "22 bp",
-      "note": "December 3; 10-year less 2-year"
+      "label": "30-year Treasury",
+      "value": "5.42%",
+      "note": "December 3 official observation"
     }
   ]
 }

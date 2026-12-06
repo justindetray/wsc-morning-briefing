@@ -42,5 +42,7 @@
       "hike_75": 0.435712,
       "hike_100": 0.154355
     }
-  ]
+  ],
+  "raw_helper_status": "DEGRADED",
+  "reason": "Friday settlement; no intervening session"
 }
