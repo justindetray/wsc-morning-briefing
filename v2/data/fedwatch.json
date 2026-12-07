@@ -44,5 +44,5 @@
     }
   ],
   "raw_helper_status": "DEGRADED",
-  "reason": "Friday settlement; no intervening session"
+  "reason": "Friday settlement; Monday has not settled"
 }

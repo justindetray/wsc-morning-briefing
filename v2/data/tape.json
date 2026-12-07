@@ -1,83 +1,83 @@
 {
   "ES": {
     "label": "ES",
-    "value": 7305.0,
-    "prev_close": 7415.5,
-    "delta_pct": -1.4901220416694727,
-    "as_of": "2026-12-04T21:59:00+00:00",
+    "value": 7299.75,
+    "prev_close": 7305.0,
+    "delta_pct": -0.07186858316221567,
+    "as_of": "2026-12-07T10:52:31+00:00",
     "source": "Quote API ESUSD",
-    "note": "Friday session; no Sunday morning trade",
-    "status": "CLOSED"
+    "note": "Monday 10:52 UTC vs vendor prior close",
+    "status": "LIVE"
   },
   "NQ": {
     "label": "NQ",
-    "value": 26937.75,
-    "prev_close": 27656.5,
-    "delta_pct": -2.5988465640988556,
-    "as_of": "2026-12-04T21:59:00+00:00",
+    "value": 26810.0,
+    "prev_close": 26937.75,
+    "delta_pct": -0.4742415383615972,
+    "as_of": "2026-12-07T10:52:32+00:00",
     "source": "Quote API NQUSD",
-    "note": "Friday session; no Sunday morning trade",
-    "status": "CLOSED"
+    "note": "Monday 10:52 UTC vs vendor prior close",
+    "status": "LIVE"
   },
   "YM": {
     "label": "YM",
-    "value": 50809.0,
-    "prev_close": 51238.0,
-    "delta_pct": -0.8372692142550431,
-    "as_of": "2026-12-04T21:59:58+00:00",
+    "value": 50892.0,
+    "prev_close": 50809.0,
+    "delta_pct": 0.16335688559112604,
+    "as_of": "2026-12-07T10:52:19+00:00",
     "source": "Quote API YMUSD",
-    "note": "Friday session; no Sunday morning trade",
-    "status": "CLOSED"
+    "note": "Monday 10:52 UTC vs vendor prior close",
+    "status": "LIVE"
   },
   "RTY": {
     "label": "RTY",
-    "value": 2773.5,
-    "prev_close": 2782.6,
-    "delta_pct": -0.3270322719758467,
-    "as_of": "2026-12-04T21:59:59+00:00",
+    "value": 2775.6,
+    "prev_close": 2773.5,
+    "delta_pct": 0.07571660356948673,
+    "as_of": "2026-12-07T10:52:09+00:00",
     "source": "Quote API RTYUSD",
-    "note": "Friday session; no Sunday morning trade",
-    "status": "CLOSED"
+    "note": "Monday 10:52 UTC vs vendor prior close",
+    "status": "LIVE"
   },
   "DXY": {
     "label": "DXY",
-    "value": 104.871,
-    "prev_close": 105.025,
-    "delta_pct": -0.1466317543442175,
-    "as_of": "2026-12-04",
-    "source": "Daily history API DXUSD",
-    "note": "Friday daily close vs Thursday; not the last minute quote",
-    "status": "CLOSED"
+    "value": 104.64,
+    "prev_close": 104.871,
+    "delta_pct": -0.2202706181880565,
+    "as_of": "2026-12-07T10:51:16+00:00",
+    "source": "Quote API DXUSD",
+    "note": "Monday 10:51 UTC vs vendor prior close",
+    "status": "LIVE"
   },
   "WTI": {
     "label": "WTI",
-    "value": 83.15,
-    "prev_close": 84.36,
-    "delta_pct": -1.4343290659080021,
-    "as_of": "2026-12-04",
-    "source": "Daily history API CLUSD",
-    "note": "Friday daily close vs Thursday; not the last minute quote",
-    "status": "CLOSED"
+    "value": 83.54,
+    "prev_close": 83.07,
+    "delta_pct": 0.5657878897315616,
+    "as_of": "2026-12-07T11:02:21+00:00",
+    "source": "Quote API CLUSD",
+    "note": "Monday 11:02 UTC vs vendor prior close",
+    "status": "LIVE"
   },
   "BRENT": {
     "label": "BRENT",
-    "value": 91.63,
-    "prev_close": 92.94,
-    "delta_pct": -1.4095115128039626,
-    "as_of": "2026-12-04T21:59:00+00:00",
+    "value": 92.23,
+    "prev_close": 91.63,
+    "delta_pct": 0.654807377496458,
+    "as_of": "2026-12-07T11:02:08+00:00",
     "source": "Quote API BZUSD",
-    "note": "Friday session; no Sunday morning trade",
-    "status": "CLOSED"
+    "note": "Monday 11:02 UTC vs vendor prior close",
+    "status": "LIVE"
   },
   "GOLD": {
     "label": "GOLD",
-    "value": 3783.3,
-    "prev_close": 3770.9,
-    "delta_pct": 0.32883396536635967,
-    "as_of": "2026-12-04T21:59:00+00:00",
+    "value": 3792.4,
+    "prev_close": 3783.3,
+    "delta_pct": 0.24053075357490794,
+    "as_of": "2026-12-07T10:52:08+00:00",
     "source": "Quote API GCUSD",
-    "note": "Friday session; no Sunday morning trade",
-    "status": "CLOSED"
+    "note": "Monday 10:52 UTC vs vendor prior close",
+    "status": "LIVE"
   },
   "TLT": {
     "label": "TLT",
@@ -86,7 +86,7 @@
     "delta_pct": 0.8013021159384071,
     "as_of": "2026-12-04T21:00:01+00:00",
     "source": "Quote API TLT",
-    "note": "Friday session; no Sunday morning trade",
+    "note": "Friday regular close",
     "status": "CLOSED"
   },
   "SHY": {
@@ -96,8 +96,28 @@
     "delta_pct": 0.17262638717632228,
     "as_of": "2026-12-04T21:00:00+00:00",
     "source": "Quote API SHY",
-    "note": "Friday session; no Sunday morning trade",
+    "note": "Friday regular close",
     "status": "CLOSED"
+  },
+  "EURJPY": {
+    "label": "EURJPY",
+    "value": 174.237,
+    "prev_close": 173.936,
+    "delta_pct": 0.1730521571152499,
+    "as_of": "2026-12-07T11:02:33+00:00",
+    "source": "Quote API vs Polygon C:EURJPY",
+    "note": "Monday spot vs Sunday UTC close",
+    "status": "LIVE"
+  },
+  "AUDJPY": {
+    "label": "AUDJPY",
+    "value": 105.859,
+    "prev_close": 105.86,
+    "delta_pct": -0.0009446438692606307,
+    "as_of": "2026-12-07T11:02:33+00:00",
+    "source": "Quote API vs Polygon C:AUDJPY",
+    "note": "Monday spot vs Sunday UTC close",
+    "status": "LIVE"
   },
   "SPX": {
     "label": "SPX",
@@ -106,7 +126,7 @@
     "delta_pct": -1.4705683785265378,
     "as_of": "2026-12-04T21:00:00+00:00",
     "source": "Polygon I:SPX",
-    "note": "Friday cash close; no weekend equity session",
+    "note": "Friday regular close vs Thursday",
     "status": "CLOSED"
   },
   "NDX": {
@@ -116,7 +136,7 @@
     "delta_pct": -2.591741916503709,
     "as_of": "2026-12-04T21:00:00+00:00",
     "source": "Polygon I:NDX",
-    "note": "Friday cash close; no weekend equity session",
+    "note": "Friday regular close vs Thursday",
     "status": "CLOSED"
   },
   "DJI": {
@@ -126,7 +146,7 @@
     "delta_pct": -0.7742459614906161,
     "as_of": "2026-12-04T21:00:00+00:00",
     "source": "Polygon I:DJI",
-    "note": "Friday cash close; no weekend equity session",
+    "note": "Friday regular close vs Thursday",
     "status": "CLOSED"
   },
   "SOX": {
@@ -136,7 +156,7 @@
     "delta_pct": -6.396650930158943,
     "as_of": "2026-12-04T21:00:00+00:00",
     "source": "Polygon I:SOX",
-    "note": "Friday cash close; no weekend equity session",
+    "note": "Friday regular close vs Thursday",
     "status": "CLOSED"
   },
   "VIX": {
@@ -146,37 +166,17 @@
     "delta_pct": 17.388949079089922,
     "as_of": "2026-12-04T21:00:00+00:00",
     "source": "Polygon I:VIX",
-    "note": "Friday cash close; no weekend equity session",
-    "status": "CLOSED"
-  },
-  "EURJPY": {
-    "label": "EURJPY",
-    "value": 173.99,
-    "prev_close": 174.001,
-    "delta_pct": -0.006321802748254779,
-    "as_of": "2026-12-04T00:00:00+00:00",
-    "source": "Polygon C:EURJPY",
-    "note": "Friday UTC FX close",
-    "status": "CLOSED"
-  },
-  "AUDJPY": {
-    "label": "AUDJPY",
-    "value": 105.721,
-    "prev_close": 106.521,
-    "delta_pct": -0.751025619361434,
-    "as_of": "2026-12-04T00:00:00+00:00",
-    "source": "Polygon C:AUDJPY",
-    "note": "Friday UTC FX close",
+    "note": "Friday regular close vs Thursday",
     "status": "CLOSED"
   },
   "BTC": {
     "label": "BTC",
-    "value": 43021.46,
-    "prev_close": 45429.12,
-    "delta_pct": -5.299816505360444,
-    "as_of": "2026-12-05T23:59:59.999000+00:00",
+    "value": 46390.51,
+    "prev_close": 43021.46,
+    "delta_pct": 7.831091738867069,
+    "as_of": "2026-12-06T23:59:59.999000+00:00",
     "source": "Polygon X:BTCUSD /prev",
-    "note": "Saturday completed UTC day, not Sunday spot",
+    "note": "Completed Sunday UTC day; not spot",
     "status": "CLOSED"
   },
   "US2Y": {

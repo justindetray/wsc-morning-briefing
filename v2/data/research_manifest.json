@@ -1,24 +1,9 @@
 {
-  "as_of": "2026-12-06T11:03:40.798445+00:00",
+  "as_of": "2026-12-07T11:03:55.943168+00:00",
   "sources": [
     {
-      "name": "Joint statement from Anthropic and OpenAI",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "note": ""
-    },
-    {
-      "name": "Barrick: Reko Diq update",
-      "url": "https://www.barrick.com/English/news/news-details/2026/barrick-confirms-fatalities-following-attack-at-reko-diq/default.aspx",
-      "note": ""
-    },
-    {
-      "name": "Polygon Bitcoin daily bar",
-      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev",
-      "note": ""
-    },
-    {
-      "name": "BLS employment report",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "name": "New York Fed calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
       "note": ""
     },
     {
@@ -27,8 +12,28 @@
       "note": ""
     },
     {
-      "name": "New York Fed calendar",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "name": "TreasuryDirect: auction announcements",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json",
+      "note": ""
+    },
+    {
+      "name": "Hello Group quarterly results",
+      "url": "https://www.prnewswire.com/news-releases/hello-group-inc-announces-unaudited-financial-results-for-the-third-quarter-of-2026-302958975.html",
+      "note": ""
+    },
+    {
+      "name": "Hello Group webcast",
+      "url": "https://ir.hellogroup.com/webcasts/",
+      "note": ""
+    },
+    {
+      "name": "Associated Press: early Asian markets",
+      "url": "https://www.newsday.com/business/stocks-markets-nvidia-ai-oil-k22382",
+      "note": ""
+    },
+    {
+      "name": "BLS employment report",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
       "note": ""
     },
     {
@@ -39,6 +44,11 @@
     {
       "name": "CME FedWatch",
       "url": "https://www.cmegroup.com/market-data/market-data-api/fedwatch-api.html",
+      "note": ""
+    },
+    {
+      "name": "Polygon Bitcoin aggregates",
+      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev",
       "note": ""
     }
   ]

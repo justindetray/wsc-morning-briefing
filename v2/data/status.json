@@ -1,97 +1,97 @@
 {
-  "build_started": "2026-12-06T11:03:40.798445+00:00",
-  "edition": "Sunday weekend edition",
+  "build_started": "2026-12-07T11:03:55.943168+00:00",
+  "edition": "Monday premarket",
   "degraded_count": 0,
   "fields": [
     {
       "field": "ES",
-      "status": "CLOSED",
-      "reason": "Friday session; no Sunday morning trade"
+      "status": "LIVE",
+      "reason": "Monday 10:52 UTC vs vendor prior close"
     },
     {
       "field": "NQ",
-      "status": "CLOSED",
-      "reason": "Friday session; no Sunday morning trade"
+      "status": "LIVE",
+      "reason": "Monday 10:52 UTC vs vendor prior close"
     },
     {
       "field": "YM",
-      "status": "CLOSED",
-      "reason": "Friday session; no Sunday morning trade"
+      "status": "LIVE",
+      "reason": "Monday 10:52 UTC vs vendor prior close"
     },
     {
       "field": "RTY",
-      "status": "CLOSED",
-      "reason": "Friday session; no Sunday morning trade"
+      "status": "LIVE",
+      "reason": "Monday 10:52 UTC vs vendor prior close"
     },
     {
       "field": "DXY",
-      "status": "CLOSED",
-      "reason": "Friday daily close vs Thursday; not the last minute quote"
+      "status": "LIVE",
+      "reason": "Monday 10:51 UTC vs vendor prior close"
     },
     {
       "field": "WTI",
-      "status": "CLOSED",
-      "reason": "Friday daily close vs Thursday; not the last minute quote"
+      "status": "LIVE",
+      "reason": "Monday 11:02 UTC vs vendor prior close"
     },
     {
       "field": "BRENT",
-      "status": "CLOSED",
-      "reason": "Friday session; no Sunday morning trade"
+      "status": "LIVE",
+      "reason": "Monday 11:02 UTC vs vendor prior close"
     },
     {
       "field": "GOLD",
-      "status": "CLOSED",
-      "reason": "Friday session; no Sunday morning trade"
+      "status": "LIVE",
+      "reason": "Monday 10:52 UTC vs vendor prior close"
     },
     {
       "field": "TLT",
       "status": "CLOSED",
-      "reason": "Friday session; no Sunday morning trade"
+      "reason": "Friday regular close"
     },
     {
       "field": "SHY",
       "status": "CLOSED",
-      "reason": "Friday session; no Sunday morning trade"
+      "reason": "Friday regular close"
+    },
+    {
+      "field": "EURJPY",
+      "status": "LIVE",
+      "reason": "Monday spot vs Sunday UTC close"
+    },
+    {
+      "field": "AUDJPY",
+      "status": "LIVE",
+      "reason": "Monday spot vs Sunday UTC close"
     },
     {
       "field": "SPX",
       "status": "CLOSED",
-      "reason": "Friday cash close; no weekend equity session"
+      "reason": "Friday regular close vs Thursday"
     },
     {
       "field": "NDX",
       "status": "CLOSED",
-      "reason": "Friday cash close; no weekend equity session"
+      "reason": "Friday regular close vs Thursday"
     },
     {
       "field": "DJI",
       "status": "CLOSED",
-      "reason": "Friday cash close; no weekend equity session"
+      "reason": "Friday regular close vs Thursday"
     },
     {
       "field": "SOX",
       "status": "CLOSED",
-      "reason": "Friday cash close; no weekend equity session"
+      "reason": "Friday regular close vs Thursday"
     },
     {
       "field": "VIX",
       "status": "CLOSED",
-      "reason": "Friday cash close; no weekend equity session"
-    },
-    {
-      "field": "EURJPY",
-      "status": "CLOSED",
-      "reason": "Friday UTC FX close"
-    },
-    {
-      "field": "AUDJPY",
-      "status": "CLOSED",
-      "reason": "Friday UTC FX close"
+      "reason": "Friday regular close vs Thursday"
     },
     {
       "field": "BTC",
       "status": "CLOSED",
-      "reason": "Saturday completed UTC day, not Sunday spot"
+      "reason": "Completed Sunday UTC day; not spot"
     },
     {
       "field": "US2Y",

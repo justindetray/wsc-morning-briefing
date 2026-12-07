@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "items": [
     {
       "label": "Payrolls",
@@ -15,11 +15,6 @@
       "label": "Payroll revisions",
       "value": "-78,000",
       "note": "September and October combined"
-    },
-    {
-      "label": "October jobs gain",
-      "value": "+144,000",
-      "note": "Revised from +165,000"
     },
     {
       "label": "2-year Treasury",

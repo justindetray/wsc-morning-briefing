@@ -1,36 +1,71 @@
 {
-  "last_curated": "2026-12-06",
+  "last_curated": "2026-12-07",
   "macro": [
     {
       "date": "2026-12-07",
       "time_et": "11:00",
       "event": "New York Fed Survey of Consumer Expectations",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-07",
+      "time_et": "11:30",
+      "event": "13- and 26-week Treasury bills: competitive bids close",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-07",
+      "time_et": "13:00",
+      "event": "3-year Treasury note: competitive bids close",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-07",
+      "time_et": "13:00",
+      "event": "Fed commercial paper",
+      "note": "",
       "importance": "medium"
     },
     {
       "date": "2026-12-07",
       "time_et": "15:00",
       "event": "Federal Reserve consumer credit",
+      "note": "",
       "importance": "medium"
     },
     {
-      "date": "2026-12-08",
-      "time_et": "08:30",
-      "event": "Revised productivity and costs",
+      "date": "2026-12-07",
+      "time_et": "16:15",
+      "event": "Fed H.10 foreign exchange and H.15 interest rates",
+      "note": "",
       "importance": "medium"
     },
     {
       "date": "2026-12-09",
       "time_et": "14:00",
       "event": "FOMC rate decision",
-      "importance": "high"
+      "note": "",
+      "importance": "medium"
     },
     {
       "date": "2026-12-09",
       "time_et": "14:30",
       "event": "FOMC press conference",
-      "importance": "high"
+      "note": "",
+      "importance": "medium"
     }
   ],
-  "earnings": []
+  "earnings": [
+    {
+      "ticker": "MOMO",
+      "name": "Hello Group",
+      "date": "2026-12-07",
+      "time_et": "BMO",
+      "session": "pre-market",
+      "note": "Reported; 06:00 ET call"
+    }
+  ]
 }
