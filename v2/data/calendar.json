@@ -1,46 +1,44 @@
 {
-  "last_curated": "2026-12-07",
+  "last_curated": "2026-12-08",
   "macro": [
     {
-      "date": "2026-12-07",
-      "time_et": "11:00",
-      "event": "New York Fed Survey of Consumer Expectations",
-      "note": "",
-      "importance": "medium"
+      "date": "2026-12-08",
+      "time_et": "08:30",
+      "event": "Third-quarter productivity and costs",
+      "note": "Revised estimate",
+      "consensus": "",
+      "importance": "high"
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
+      "time_et": "08:30",
+      "event": "October U.S. trade in goods and services",
+      "note": "MarketWatch median forecast",
+      "consensus": "$119.3B deficit",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-08",
+      "time_et": "08:30",
+      "event": "Toll Brothers results call",
+      "note": "Results released Monday after close",
+      "consensus": "",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-08",
       "time_et": "11:30",
-      "event": "13- and 26-week Treasury bills: competitive bids close",
+      "event": "6-week Treasury bill: competitive bids close",
       "note": "",
+      "consensus": "",
       "importance": "medium"
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "time_et": "13:00",
-      "event": "3-year Treasury note: competitive bids close",
+      "event": "10-year Treasury note reopening: competitive bids close",
       "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-07",
-      "time_et": "13:00",
-      "event": "Fed commercial paper",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-07",
-      "time_et": "15:00",
-      "event": "Federal Reserve consumer credit",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-07",
-      "time_et": "16:15",
-      "event": "Fed H.10 foreign exchange and H.15 interest rates",
-      "note": "",
+      "consensus": "",
       "importance": "medium"
     },
     {
@@ -48,6 +46,7 @@
       "time_et": "14:00",
       "event": "FOMC rate decision",
       "note": "",
+      "consensus": "",
       "importance": "medium"
     },
     {
@@ -55,17 +54,18 @@
       "time_et": "14:30",
       "event": "FOMC press conference",
       "note": "",
+      "consensus": "",
       "importance": "medium"
     }
   ],
   "earnings": [
     {
-      "ticker": "MOMO",
-      "name": "Hello Group",
-      "date": "2026-12-07",
-      "time_et": "BMO",
-      "session": "pre-market",
-      "note": "Reported; 06:00 ET call"
+      "date": "2026-12-08",
+      "name": "Synopsys",
+      "ticker": "SNPS",
+      "session": "after-close",
+      "time_et": "AMC",
+      "note": "Call at 5 p.m. ET"
     }
   ]
 }

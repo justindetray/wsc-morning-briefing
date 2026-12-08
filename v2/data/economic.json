@@ -1,40 +1,45 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "items": [
     {
-      "label": "Payrolls",
-      "value": "-6,000",
-      "note": "November BLS report, issued December 4"
+      "label": "One-year inflation expectation",
+      "value": "3.5%",
+      "note": "November New York Fed survey; down 0.4 percentage point"
     },
     {
-      "label": "Unemployment",
-      "value": "4.0%",
-      "note": "November household survey"
+      "label": "Three-year inflation expectation",
+      "value": "3.2%",
+      "note": "November survey; down 0.1 percentage point"
     },
     {
-      "label": "Payroll revisions",
-      "value": "-78,000",
-      "note": "September and October combined"
+      "label": "Five-year inflation expectation",
+      "value": "3.0%",
+      "note": "November survey; unchanged"
+    },
+    {
+      "label": "Australian cash rate",
+      "value": "4.85%",
+      "note": "RBA on December 8; unchanged"
     },
     {
       "label": "2-year Treasury",
-      "value": "4.86%",
-      "note": "December 3 official observation"
+      "value": "4.79%",
+      "note": "December 4 official observation, not a Tuesday quote"
     },
     {
       "label": "5-year Treasury",
-      "value": "4.92%",
-      "note": "December 3 official observation"
+      "value": "4.85%",
+      "note": "December 4 official observation, not a Tuesday quote"
     },
     {
       "label": "10-year Treasury",
-      "value": "5.08%",
-      "note": "December 3 official observation"
+      "value": "5.01%",
+      "note": "December 4 official observation, not a Tuesday quote"
     },
     {
       "label": "30-year Treasury",
-      "value": "5.42%",
-      "note": "December 3 official observation"
+      "value": "5.37%",
+      "note": "December 4 official observation, not a Tuesday quote"
     }
   ]
 }

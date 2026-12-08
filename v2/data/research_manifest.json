@@ -1,44 +1,54 @@
 {
-  "as_of": "2026-12-07T11:03:55.943168+00:00",
+  "as_of": "2026-12-08T11:04:01.768760+00:00",
   "sources": [
     {
-      "name": "New York Fed calendar",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "name": "RBA decision",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
       "note": ""
     },
     {
-      "name": "Federal Reserve calendar",
+      "name": "Chinese government: customs release",
+      "url": "https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html",
+      "note": ""
+    },
+    {
+      "name": "Toll Brothers quarterly results",
+      "url": "https://investors.tollbrothers.com/news-and-events/press-releases/2026/12-07-2026-213031019",
+      "note": ""
+    },
+    {
+      "name": "BLS release calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "note": ""
+    },
+    {
+      "name": "BEA release calendar",
+      "url": "https://www.bea.gov/news/schedule",
+      "note": ""
+    },
+    {
+      "name": "MarketWatch economist poll",
+      "url": "https://www.marketwatch.com/economy-politics/calendar",
+      "note": ""
+    },
+    {
+      "name": "New York Fed expectations survey",
+      "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
+      "note": ""
+    },
+    {
+      "name": "Synopsys earnings announcement",
+      "url": "https://news.synopsys.com/2026-11-05-Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026",
+      "note": ""
+    },
+    {
+      "name": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "note": ""
     },
     {
-      "name": "TreasuryDirect: auction announcements",
+      "name": "TreasuryDirect auctions",
       "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json",
-      "note": ""
-    },
-    {
-      "name": "Hello Group quarterly results",
-      "url": "https://www.prnewswire.com/news-releases/hello-group-inc-announces-unaudited-financial-results-for-the-third-quarter-of-2026-302958975.html",
-      "note": ""
-    },
-    {
-      "name": "Hello Group webcast",
-      "url": "https://ir.hellogroup.com/webcasts/",
-      "note": ""
-    },
-    {
-      "name": "Associated Press: early Asian markets",
-      "url": "https://www.newsday.com/business/stocks-markets-nvidia-ai-oil-k22382",
-      "note": ""
-    },
-    {
-      "name": "BLS employment report",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "note": ""
-    },
-    {
-      "name": "Federal Reserve H.15",
-      "url": "https://www.federalreserve.gov/releases/h15/",
       "note": ""
     },
     {
@@ -47,7 +57,7 @@
       "note": ""
     },
     {
-      "name": "Polygon Bitcoin aggregates",
+      "name": "Polygon Bitcoin",
       "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev",
       "note": ""
     }
