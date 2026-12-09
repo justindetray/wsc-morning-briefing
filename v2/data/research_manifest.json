@@ -1,65 +1,65 @@
 {
-  "as_of": "2026-12-08T11:04:01.768760+00:00",
+  "as_of": "2026-12-09T11:04:43.641178+00:00",
   "sources": [
     {
-      "name": "RBA decision",
-      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
-      "note": ""
+      "name": "Federal Reserve: meeting times",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
     },
     {
-      "name": "Chinese government: customs release",
-      "url": "https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html",
-      "note": ""
+      "name": "CME: FedWatch data",
+      "url": "https://www.cmegroup.com/market-data/market-data-api/fedwatch-api.html"
     },
     {
-      "name": "Toll Brothers quarterly results",
-      "url": "https://investors.tollbrothers.com/news-and-events/press-releases/2026/12-07-2026-213031019",
-      "note": ""
+      "name": "Federal Reserve: October policy band",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
     },
     {
-      "name": "BLS release calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
-      "note": ""
+      "name": "NAR: housing release schedule",
+      "url": "https://www.nar.realtor/press-releases/nar-statistical-news-release-schedule"
     },
     {
-      "name": "BEA release calendar",
-      "url": "https://www.bea.gov/news/schedule",
-      "note": ""
+      "name": "Census: wholesale trade schedule",
+      "url": "https://www.census.gov/wholesale/release_schedule.html"
     },
     {
-      "name": "MarketWatch economist poll",
-      "url": "https://www.marketwatch.com/economy-politics/calendar",
-      "note": ""
+      "name": "MarketWatch: economist survey",
+      "url": "https://www.marketwatch.com/economy-politics/calendar"
     },
     {
-      "name": "New York Fed expectations survey",
-      "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
-      "note": ""
+      "name": "China National Bureau of Statistics: November CPI",
+      "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261209_1966050.html"
     },
     {
-      "name": "Synopsys earnings announcement",
-      "url": "https://news.synopsys.com/2026-11-05-Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026",
-      "note": ""
+      "name": "Synopsys: fourth-quarter results",
+      "url": "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026"
     },
     {
-      "name": "Fed calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "note": ""
+      "name": "BEA: October U.S. trade",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
     },
     {
-      "name": "TreasuryDirect auctions",
-      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json",
-      "note": ""
+      "name": "TreasuryDirect: auction schedule",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json"
     },
     {
-      "name": "CME FedWatch",
-      "url": "https://www.cmegroup.com/market-data/market-data-api/fedwatch-api.html",
-      "note": ""
+      "name": "BLS: December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
-      "name": "Polygon Bitcoin",
-      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev",
-      "note": ""
+      "name": "Broadcom: release date",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+    },
+    {
+      "name": "Chewy: release date",
+      "url": "https://investor.chewy.com/news-and-events/news/news-details/2026/Chewy-Announces-Fiscal-Third-Quarter-Financial-Results-Conference-Call/default.aspx"
+    },
+    {
+      "name": "Federal Reserve: Treasury yields",
+      "url": "https://www.federalreserve.gov/releases/h15/"
+    },
+    {
+      "name": "Polygon: Bitcoin completed bar",
+      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev"
     }
   ]
 }

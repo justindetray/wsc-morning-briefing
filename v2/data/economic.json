@@ -1,45 +1,45 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "items": [
     {
-      "label": "One-year inflation expectation",
-      "value": "3.5%",
-      "note": "November New York Fed survey; down 0.4 percentage point"
+      "label": "U.S. trade deficit",
+      "value": "$120.3B",
+      "note": "October; September revised to $104.5B"
     },
     {
-      "label": "Three-year inflation expectation",
-      "value": "3.2%",
-      "note": "November survey; down 0.1 percentage point"
+      "label": "U.S. exports",
+      "value": "$331.4B",
+      "note": "October; rose $9.1B"
     },
     {
-      "label": "Five-year inflation expectation",
-      "value": "3.0%",
-      "note": "November survey; unchanged"
+      "label": "U.S. imports",
+      "value": "$451.6B",
+      "note": "October; rose $24.8B"
     },
     {
-      "label": "Australian cash rate",
-      "value": "4.85%",
-      "note": "RBA on December 8; unchanged"
+      "label": "China inflation",
+      "value": "+0.6%",
+      "note": "November year over year; -0.2% month over month"
     },
     {
       "label": "2-year Treasury",
       "value": "4.79%",
-      "note": "December 4 official observation, not a Tuesday quote"
+      "note": "December 7 official reading; not a Wednesday quote"
     },
     {
       "label": "5-year Treasury",
-      "value": "4.85%",
-      "note": "December 4 official observation, not a Tuesday quote"
+      "value": "4.84%",
+      "note": "December 7 official reading; not a Wednesday quote"
     },
     {
       "label": "10-year Treasury",
       "value": "5.01%",
-      "note": "December 4 official observation, not a Tuesday quote"
+      "note": "December 7 official reading; not a Wednesday quote"
     },
     {
       "label": "30-year Treasury",
       "value": "5.37%",
-      "note": "December 4 official observation, not a Tuesday quote"
+      "note": "December 7 official reading; not a Wednesday quote"
     }
   ]
 }
