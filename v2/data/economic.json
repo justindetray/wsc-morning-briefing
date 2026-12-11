@@ -1,45 +1,45 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-11",
   "items": [
     {
-      "label": "U.S. trade deficit",
-      "value": "$120.3B",
-      "note": "October; September revised to $104.5B"
+      "label": "U.S. headline CPI",
+      "value": "-0.1%",
+      "note": "November month over month; +3.7% year over year"
     },
     {
-      "label": "U.S. exports",
-      "value": "$331.4B",
-      "note": "October; rose $9.1B"
+      "label": "U.S. core CPI",
+      "value": "+0.2%",
+      "note": "November month over month; +2.9% year over year"
     },
     {
-      "label": "U.S. imports",
-      "value": "$451.6B",
-      "note": "October; rose $24.8B"
+      "label": "Gasoline prices",
+      "value": "-8.6%",
+      "note": "November seasonally adjusted monthly change"
     },
     {
-      "label": "China inflation",
-      "value": "+0.6%",
-      "note": "November year over year; -0.2% month over month"
+      "label": "UK GDP",
+      "value": "0.0%",
+      "note": "October month over month; +0.6% over the latest three months"
     },
     {
       "label": "2-year Treasury",
-      "value": "4.79%",
-      "note": "December 7 official reading; not a Wednesday quote"
+      "value": "4.78%",
+      "note": "December 9 official observation; not a Friday quote"
     },
     {
       "label": "5-year Treasury",
-      "value": "4.84%",
-      "note": "December 7 official reading; not a Wednesday quote"
+      "value": "4.78%",
+      "note": "December 9 official observation; not a Friday quote"
     },
     {
       "label": "10-year Treasury",
-      "value": "5.01%",
-      "note": "December 7 official reading; not a Wednesday quote"
+      "value": "4.92%",
+      "note": "December 9 official observation; not a Friday quote"
     },
     {
       "label": "30-year Treasury",
-      "value": "5.37%",
-      "note": "December 7 official reading; not a Wednesday quote"
+      "value": "5.31%",
+      "note": "December 9 official observation; not a Friday quote"
     }
   ]
 }

@@ -1,117 +1,117 @@
 {
-  "build_started": "2026-12-09T11:04:43.641178+00:00",
-  "edition": "Wednesday premarket",
+  "build_started": "2026-12-11T11:09:02.987870+00:00",
+  "edition": "Friday premarket",
   "degraded_count": 0,
   "fields": [
     {
       "field": "ES",
       "status": "LIVE",
-      "reason": "Wednesday futures vs prior settlement"
+      "reason": "Friday futures vs prior settlement"
     },
     {
       "field": "NQ",
       "status": "LIVE",
-      "reason": "Wednesday futures vs prior settlement"
+      "reason": "Friday futures vs prior settlement"
     },
     {
       "field": "YM",
       "status": "LIVE",
-      "reason": "Wednesday futures vs prior settlement"
+      "reason": "Friday futures vs prior settlement"
     },
     {
       "field": "RTY",
       "status": "LIVE",
-      "reason": "Wednesday futures vs prior settlement"
+      "reason": "Friday futures vs prior settlement"
     },
     {
       "field": "DXY",
       "status": "LIVE",
-      "reason": "Wednesday futures vs prior settlement"
+      "reason": "Friday futures vs prior settlement"
     },
     {
       "field": "GOLD",
       "status": "LIVE",
-      "reason": "Wednesday futures vs prior settlement"
+      "reason": "Friday futures vs prior settlement"
     },
     {
       "field": "WTI",
       "status": "LIVE",
-      "reason": "Wednesday futures vs prior settlement"
+      "reason": "Friday futures vs prior settlement"
     },
     {
       "field": "BRENT",
       "status": "LIVE",
-      "reason": "Wednesday futures vs prior settlement"
+      "reason": "Friday futures vs prior settlement"
     },
     {
       "field": "EURJPY",
       "status": "LIVE",
-      "reason": "Wednesday spot vs Tuesday UTC close"
+      "reason": "Friday spot vs Thursday UTC close"
     },
     {
       "field": "AUDJPY",
       "status": "LIVE",
-      "reason": "Wednesday spot vs Tuesday UTC close"
+      "reason": "Friday spot vs Thursday UTC close"
     },
     {
       "field": "TLT",
       "status": "CLOSED",
-      "reason": "Tuesday regular close"
+      "reason": "Thursday regular close"
     },
     {
       "field": "SHY",
       "status": "CLOSED",
-      "reason": "Tuesday regular close"
+      "reason": "Thursday regular close"
     },
     {
       "field": "SPX",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "NDX",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "DJI",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "SOX",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "VIX",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "BTC",
       "status": "CLOSED",
-      "reason": "Tuesday UTC bar, not spot"
+      "reason": "Thursday UTC bar, not spot"
     },
     {
       "field": "US2Y",
       "status": "CLOSED",
-      "reason": "Dec 7 official observation; not current trading"
+      "reason": "Dec 9 official observation; not current trading"
     },
     {
       "field": "US5Y",
       "status": "CLOSED",
-      "reason": "Dec 7 official observation; not current trading"
+      "reason": "Dec 9 official observation; not current trading"
     },
     {
       "field": "US10Y",
       "status": "CLOSED",
-      "reason": "Dec 7 official observation; not current trading"
+      "reason": "Dec 9 official observation; not current trading"
     },
     {
       "field": "US30Y",
       "status": "CLOSED",
-      "reason": "Dec 7 official observation; not current trading"
+      "reason": "Dec 9 official observation; not current trading"
     }
   ]
 }

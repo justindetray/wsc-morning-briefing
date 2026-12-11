@@ -1,64 +1,52 @@
 {
-  "as_of": "2026-12-09T11:04:43.641178+00:00",
+  "as_of": "2026-12-11T11:09:02.987870+00:00",
   "sources": [
     {
-      "name": "Federal Reserve: meeting times",
+      "name": "House Clerk: December 10 roll call 354",
+      "url": "https://clerk.house.gov/Votes/2026354"
+    },
+    {
+      "name": "Costco: first-quarter results",
+      "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+    },
+    {
+      "name": "UK ONS: October GDP",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+    },
+    {
+      "name": "BLS: November consumer prices",
+      "url": "https://www.bls.gov/news.Release/cpi.htm"
+    },
+    {
+      "name": "New York Fed: economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    },
+    {
+      "name": "Federal Reserve: events calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    },
+    {
+      "name": "Johnson Outdoors: reporting date",
+      "url": "https://www.johnsonoutdoors.com/us/fy26_q4results"
+    },
+    {
+      "name": "Oracle: reporting date",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "name": "Federal Reserve: policy band",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
       "name": "CME: FedWatch data",
       "url": "https://www.cmegroup.com/market-data/market-data-api/fedwatch-api.html"
     },
     {
-      "name": "Federal Reserve: October policy band",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
-    },
-    {
-      "name": "NAR: housing release schedule",
-      "url": "https://www.nar.realtor/press-releases/nar-statistical-news-release-schedule"
-    },
-    {
-      "name": "Census: wholesale trade schedule",
-      "url": "https://www.census.gov/wholesale/release_schedule.html"
-    },
-    {
-      "name": "MarketWatch: economist survey",
-      "url": "https://www.marketwatch.com/economy-politics/calendar"
-    },
-    {
-      "name": "China National Bureau of Statistics: November CPI",
-      "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261209_1966050.html"
-    },
-    {
-      "name": "Synopsys: fourth-quarter results",
-      "url": "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026"
-    },
-    {
-      "name": "BEA: October U.S. trade",
-      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
-    },
-    {
-      "name": "TreasuryDirect: auction schedule",
-      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json"
-    },
-    {
-      "name": "BLS: December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-    },
-    {
-      "name": "Broadcom: release date",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
-    },
-    {
-      "name": "Chewy: release date",
-      "url": "https://investor.chewy.com/news-and-events/news/news-details/2026/Chewy-Announces-Fiscal-Third-Quarter-Financial-Results-Conference-Call/default.aspx"
-    },
-    {
       "name": "Federal Reserve: Treasury yields",
       "url": "https://www.federalreserve.gov/releases/h15/"
     },
     {
-      "name": "Polygon: Bitcoin completed bar",
+      "name": "Polygon: completed Bitcoin bar",
       "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev"
     }
   ]
