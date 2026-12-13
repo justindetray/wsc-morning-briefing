@@ -1,44 +1,48 @@
 {
-  "as_of": "2026-12-11T11:09:02.987870+00:00",
+  "as_of": "2026-12-13T11:07:41.692490+00:00",
   "sources": [
     {
-      "name": "House Clerk: December 10 roll call 354",
-      "url": "https://clerk.house.gov/Votes/2026354"
+      "name": "White House: H.R. 1520",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
     },
     {
-      "name": "Costco: first-quarter results",
-      "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+      "name": "China: departure for Miami",
+      "url": "https://english.www.gov.cn/news/202612/13/content_WS6b1e0a56c6d00ca5f9a0edac.html"
     },
     {
-      "name": "UK ONS: October GDP",
-      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+      "name": "State Department: G20 summit",
+      "url": "https://www.state.gov/policy-issues/g20/feed/"
     },
     {
-      "name": "BLS: November consumer prices",
-      "url": "https://www.bls.gov/news.Release/cpi.htm"
+      "name": "USTR: Mexico determination",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and"
     },
     {
-      "name": "New York Fed: economic calendar",
+      "name": "New York Fed: staff nowcast",
+      "url": "https://www.newyorkfed.org/research/amec"
+    },
+    {
+      "name": "New York Fed: calendar",
       "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
     },
     {
-      "name": "Federal Reserve: events calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+      "name": "BLS: calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
-      "name": "Johnson Outdoors: reporting date",
-      "url": "https://www.johnsonoutdoors.com/us/fy26_q4results"
-    },
-    {
-      "name": "Oracle: reporting date",
+      "name": "Oracle: earnings date",
       "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
     },
     {
-      "name": "Federal Reserve: policy band",
+      "name": "TreasuryDirect: auctions",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json"
+    },
+    {
+      "name": "Federal Reserve: target range",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "name": "CME: FedWatch data",
+      "name": "CME: FedWatch",
       "url": "https://www.cmegroup.com/market-data/market-data-api/fedwatch-api.html"
     },
     {
@@ -46,7 +50,7 @@
       "url": "https://www.federalreserve.gov/releases/h15/"
     },
     {
-      "name": "Polygon: completed Bitcoin bar",
+      "name": "Polygon: Bitcoin",
       "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev"
     }
   ]
