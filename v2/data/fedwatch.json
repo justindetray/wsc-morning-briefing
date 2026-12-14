@@ -42,5 +42,7 @@
       "hike_75": 0.282352,
       "hike_100": 0.058372
     }
-  ]
+  ],
+  "raw_helper_status": "DEGRADED",
+  "reason": "Friday settlement; Monday has not settled"
 }

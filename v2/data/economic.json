@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "items": [
     {
-      "label": "NY Fed Q4 growth estimate",
-      "value": "3.0%",
-      "note": "December 11 staff nowcast; not official GDP"
-    },
-    {
-      "label": "10-year less 2-year yield",
-      "value": "15 bp",
-      "note": "December 10 official readings"
+      "label": "Japan: large manufacturers",
+      "value": "+27",
+      "note": "December Tankan; September +24"
     },
     {
       "label": "January quarter-point hike",
       "value": "82.7%",
-      "note": "Friday CME settlement; Thursday was 71.2%"
+      "note": "Friday settlement, unchanged over weekend"
+    },
+    {
+      "label": "10-year less 2-year",
+      "value": "15 bp",
+      "note": "December 10 official yields"
     },
     {
       "label": "2-year Treasury",

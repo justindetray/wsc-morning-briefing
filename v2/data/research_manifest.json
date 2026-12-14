@@ -1,57 +1,75 @@
 {
-  "as_of": "2026-12-13T11:07:41.692490+00:00",
+  "as_of": "2026-12-14T11:08:37.962502+00:00",
   "sources": [
     {
-      "name": "White House: H.R. 1520",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+      "name": "Bank of Japan: December Tankan",
+      "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
+      "note": ""
     },
     {
-      "name": "China: departure for Miami",
-      "url": "https://english.www.gov.cn/news/202612/13/content_WS6b1e0a56c6d00ca5f9a0edac.html"
+      "name": "Chinese embassy: Miami arrival",
+      "url": "https://us.china-embassy.gov.cn/eng/zgyw/202612/t20261214_12079358.htm",
+      "note": ""
     },
     {
-      "name": "State Department: G20 summit",
-      "url": "https://www.state.gov/policy-issues/g20/feed/"
+      "name": "AP: Asian markets",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off",
+      "note": ""
     },
     {
-      "name": "USTR: Mexico determination",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and"
+      "name": "Federal Reserve calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "note": ""
     },
     {
-      "name": "New York Fed: staff nowcast",
-      "url": "https://www.newyorkfed.org/research/amec"
+      "name": "EUR/JPY",
+      "url": "https://tradingeconomics.com/euro-area/currency",
+      "note": ""
+    },
+    {
+      "name": "AUD/JPY",
+      "url": "https://tradingeconomics.com/australia/currency",
+      "note": ""
     },
     {
       "name": "New York Fed: calendar",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "note": ""
     },
     {
       "name": "BLS: calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "note": ""
     },
     {
       "name": "Oracle: earnings date",
-      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+      "note": ""
     },
     {
       "name": "TreasuryDirect: auctions",
-      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json"
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json",
+      "note": ""
     },
     {
       "name": "Federal Reserve: target range",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "note": ""
     },
     {
       "name": "CME: FedWatch",
-      "url": "https://www.cmegroup.com/market-data/market-data-api/fedwatch-api.html"
+      "url": "https://www.cmegroup.com/market-data/market-data-api/fedwatch-api.html",
+      "note": ""
     },
     {
       "name": "Federal Reserve: Treasury yields",
-      "url": "https://www.federalreserve.gov/releases/h15/"
+      "url": "https://www.federalreserve.gov/releases/h15/",
+      "note": ""
     },
     {
       "name": "Polygon: Bitcoin",
-      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev"
+      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev",
+      "note": ""
     }
   ]
 }
