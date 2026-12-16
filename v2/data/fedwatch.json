@@ -1,10 +1,10 @@
 {
-  "status": "CLOSED",
-  "as_of": "2026-12-11",
+  "status": "LIVE",
+  "as_of": "2026-12-15",
   "meetings": [
     {
       "meetingDt": "2027-01-27",
-      "reportingDt": "2026-12-11",
+      "reportingDt": "2026-12-15",
       "hold": 0.173333,
       "cumulative_hike": 0.826667,
       "hike_25": 0.826667,
@@ -14,35 +14,33 @@
     },
     {
       "meetingDt": "2027-03-17",
-      "reportingDt": "2026-12-11",
-      "hold": 0.059181,
-      "cumulative_hike": 0.940819,
-      "hike_25": 0.3964,
-      "hike_50": 0.544419,
+      "reportingDt": "2026-12-15",
+      "hold": 0.065619,
+      "cumulative_hike": 0.934381,
+      "hike_25": 0.420667,
+      "hike_50": 0.513714,
       "hike_75": 0,
       "hike_100": 0
     },
     {
       "meetingDt": "2027-04-28",
-      "reportingDt": "2026-12-11",
-      "hold": 0.040159,
-      "cumulative_hike": 0.9598409999999999,
-      "hike_25": 0.288008,
-      "hike_50": 0.496841,
-      "hike_75": 0.174992,
+      "reportingDt": "2026-12-15",
+      "hold": 0.047339,
+      "cumulative_hike": 0.952661,
+      "hike_25": 0.321761,
+      "hike_50": 0.487794,
+      "hike_75": 0.143106,
       "hike_100": 0
     },
     {
       "meetingDt": "2027-06-09",
-      "reportingDt": "2026-12-11",
-      "hold": 0.026763,
-      "cumulative_hike": 0.9732379999999999,
-      "hike_25": 0.205333,
-      "hike_50": 0.427181,
-      "hike_75": 0.282352,
-      "hike_100": 0.058372
+      "reportingDt": "2026-12-15",
+      "hold": 0.034828,
+      "cumulative_hike": 0.965172,
+      "hike_25": 0.249235,
+      "hike_50": 0.443914,
+      "hike_75": 0.234202,
+      "hike_100": 0.037821
     }
-  ],
-  "raw_helper_status": "DEGRADED",
-  "reason": "Friday settlement; Monday has not settled"
+  ]
 }

@@ -1,75 +1,81 @@
 {
-  "as_of": "2026-12-14T11:08:37.962502+00:00",
+  "as_of": "2026-12-16T11:08:23.131489+00:00",
   "sources": [
     {
-      "name": "Bank of Japan: December Tankan",
-      "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
-      "note": ""
+      "name": "China\u2019s foreign ministry: dinner readout",
+      "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261216_12080827.html"
     },
     {
-      "name": "Chinese embassy: Miami arrival",
-      "url": "https://us.china-embassy.gov.cn/eng/zgyw/202612/t20261214_12079358.htm",
-      "note": ""
+      "name": "UK ONS: November inflation",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
     },
     {
-      "name": "AP: Asian markets",
-      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off",
-      "note": ""
+      "name": "Dow Jones: Asia",
+      "url": "https://www.morningstar.com/news/dow-jones/20261216810/asian-stocks-mixed-as-investors-weigh-feds-next-move-update"
+    },
+    {
+      "name": "BLS: producer prices",
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+    },
+    {
+      "name": "Jabil: reporting schedule",
+      "url": "https://investors.jabil.com/news/news-details/2026/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set/default.aspx"
+    },
+    {
+      "name": "MillerKnoll: results timing",
+      "url": "https://news.millerknoll.com/2026-11-18-MillerKnoll-Schedules-Second-Quarter-Fiscal-Year-2027-Conference-Call-and-Webcast"
+    },
+    {
+      "name": "ATFX: retail sales consensus",
+      "url": "https://www.atfx.com/en/analysis/market-news/20261216-daily-market-highlight"
+    },
+    {
+      "name": "CME: equity roll dates",
+      "url": "https://www.cmegroup.com/trading/equity-index/rolldates.html"
+    },
+    {
+      "name": "CME: daily settlement bulletin, section 11",
+      "url": "https://www.cmegroup.com/daily_bulletin/current/Section11_Equity_And_Index_Futures.pdf"
     },
     {
       "name": "Federal Reserve calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "note": ""
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
       "name": "EUR/JPY",
-      "url": "https://tradingeconomics.com/euro-area/currency",
-      "note": ""
+      "url": "https://tradingeconomics.com/euro-area/currency"
     },
     {
       "name": "AUD/JPY",
-      "url": "https://tradingeconomics.com/australia/currency",
-      "note": ""
+      "url": "https://tradingeconomics.com/australia/currency"
     },
     {
       "name": "New York Fed: calendar",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
-      "note": ""
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
     },
     {
       "name": "BLS: calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "note": ""
-    },
-    {
-      "name": "Oracle: earnings date",
-      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
-      "note": ""
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
       "name": "TreasuryDirect: auctions",
-      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json",
-      "note": ""
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json"
     },
     {
       "name": "Federal Reserve: target range",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "note": ""
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
       "name": "CME: FedWatch",
-      "url": "https://www.cmegroup.com/market-data/market-data-api/fedwatch-api.html",
-      "note": ""
+      "url": "https://www.cmegroup.com/market-data/market-data-api/fedwatch-api.html"
     },
     {
       "name": "Federal Reserve: Treasury yields",
-      "url": "https://www.federalreserve.gov/releases/h15/",
-      "note": ""
+      "url": "https://www.federalreserve.gov/releases/h15/"
     },
     {
       "name": "Polygon: Bitcoin",
-      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev",
-      "note": ""
+      "url": "https://api.polygon.io/v2/aggs/ticker/X:BTCUSD/prev"
     }
   ]
 }

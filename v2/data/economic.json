@@ -1,40 +1,50 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-16",
   "items": [
     {
-      "label": "Japan: large manufacturers",
-      "value": "+27",
-      "note": "December Tankan; September +24"
+      "label": "November PPI",
+      "value": "-0.1%",
+      "note": "Month over month; October +0.1%"
+    },
+    {
+      "label": "PPI excluding food, energy and trade services",
+      "value": "+0.4%",
+      "note": "November, month over month"
     },
     {
       "label": "January quarter-point hike",
       "value": "82.7%",
-      "note": "Friday settlement, unchanged over weekend"
+      "note": "December 15 settlement; Monday 85.0%"
+    },
+    {
+      "label": "January hold",
+      "value": "17.3%",
+      "note": "Current range 4.00% to 4.25%"
     },
     {
       "label": "10-year less 2-year",
-      "value": "15 bp",
-      "note": "December 10 official yields"
+      "value": "14 bp",
+      "note": "December 14 official yields"
     },
     {
       "label": "2-year Treasury",
-      "value": "4.78%",
-      "note": "December 10 official observation"
+      "value": "4.72%",
+      "note": "December 14 official observation"
     },
     {
       "label": "5-year Treasury",
-      "value": "4.78%",
-      "note": "December 10 official observation"
+      "value": "4.70%",
+      "note": "December 14 official observation"
     },
     {
       "label": "10-year Treasury",
-      "value": "4.93%",
-      "note": "December 10 official observation"
+      "value": "4.86%",
+      "note": "December 14 official observation"
     },
     {
       "label": "30-year Treasury",
-      "value": "5.30%",
-      "note": "December 10 official observation"
+      "value": "5.24%",
+      "note": "December 14 official observation"
     }
   ]
 }

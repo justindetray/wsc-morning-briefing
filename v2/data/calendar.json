@@ -1,50 +1,107 @@
 {
-  "last_curated": "2026-12-14",
+  "last_curated": "2026-12-16",
   "macro": [
     {
-      "date": "2026-12-14",
-      "time_et": "11:30",
-      "event": "13- and 26-week Treasury bills: competitive bids close",
-      "note": "",
-      "importance": "medium"
+      "date": "2026-12-16",
+      "time_et": "08:30",
+      "event": "November advance retail sales",
+      "note": "ATFX survey summary: flat vs +0.2% prior",
+      "importance": "high"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "time_et": "08:30",
+      "event": "New York Fed Business Leaders Survey",
+      "note": "",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-16",
+      "time_et": "09:00",
+      "event": "Fed: Michelle Bowman on monetary policy and supervision",
+      "note": "",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-16",
+      "time_et": "09:15",
+      "event": "Industrial production and capacity utilization",
+      "note": "",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-16",
+      "time_et": "10:00",
+      "event": "Business inventories and New York Fed Outlook-at-Risk",
+      "note": "",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-16",
+      "time_et": "10:00",
+      "event": "BLS employer costs for employee compensation",
+      "note": "",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-16",
+      "time_et": "10:30",
+      "event": "Dallas Fed Energy Survey",
+      "note": "",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-16",
+      "time_et": "11:30",
+      "event": "17-week Treasury bill: competitive bids close",
+      "note": "",
+      "importance": "high"
+    },
+    {
+      "date": "2026-12-16",
       "time_et": "13:00",
       "event": "Fed commercial paper",
       "note": "",
-      "importance": "medium"
+      "importance": "high"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "time_et": "16:15",
-      "event": "Fed H.10 exchange rates and H.15 interest rates",
+      "event": "Fed H.15 selected interest rates",
       "note": "",
-      "importance": "medium"
+      "importance": "high"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "time_et": "08:30",
-      "event": "November Producer Price Index",
+      "event": "Initial claims, housing starts and Philadelphia Fed manufacturing",
       "note": "",
-      "importance": "medium"
+      "importance": "high"
     },
     {
-      "date": "2026-12-15",
-      "time_et": "08:30",
-      "event": "Empire State Manufacturing Survey",
+      "date": "2026-12-18",
+      "time_et": "10:00",
+      "event": "Michigan consumer survey, final",
       "note": "",
-      "importance": "medium"
+      "importance": "high"
     }
   ],
   "earnings": [
     {
-      "date": "2026-12-14",
-      "name": "Oracle",
-      "ticker": "ORCL",
+      "date": "2026-12-16",
+      "name": "Jabil",
+      "ticker": "JBL",
+      "session": "pre-market",
+      "time_et": "BMO",
+      "note": "8:30 a.m. ET call"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "MillerKnoll",
+      "ticker": "MLKN",
       "session": "after-close",
       "time_et": "AMC",
-      "note": "5 p.m. ET conference call"
+      "note": "5 p.m. ET call"
     }
   ]
 }

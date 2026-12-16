@@ -1,117 +1,117 @@
 {
-  "build_started": "2026-12-14T11:08:37.962502+00:00",
-  "edition": "Monday premarket",
+  "build_started": "2026-12-16T11:08:23.131489+00:00",
+  "edition": "Wednesday premarket",
   "degraded_count": 0,
   "fields": [
     {
       "field": "ES",
       "status": "LIVE",
-      "reason": "Monday 10:57 UTC vs vendor prior close"
+      "reason": "Reference matches March CME settlement"
     },
     {
       "field": "NQ",
       "status": "LIVE",
-      "reason": "Monday 10:57 UTC vs vendor prior close"
+      "reason": "Reference matches March CME settlement"
     },
     {
       "field": "YM",
       "status": "LIVE",
-      "reason": "Monday 10:56 UTC vs vendor prior close"
+      "reason": "Wednesday vs vendor close"
     },
     {
       "field": "RTY",
       "status": "LIVE",
-      "reason": "Monday 10:56 UTC vs vendor prior close"
+      "reason": "Wednesday vs vendor close"
     },
     {
       "field": "DXY",
       "status": "LIVE",
-      "reason": "Monday 10:53 UTC vs vendor prior close"
-    },
-    {
-      "field": "WTI",
-      "status": "LIVE",
-      "reason": "Monday 11:07 UTC vs vendor prior close"
-    },
-    {
-      "field": "BRENT",
-      "status": "LIVE",
-      "reason": "Monday 11:06 UTC vs vendor prior close"
+      "reason": "Wednesday vs vendor close"
     },
     {
       "field": "GOLD",
       "status": "LIVE",
-      "reason": "Monday 10:57 UTC vs vendor prior close"
+      "reason": "Wednesday vs vendor close"
     },
     {
-      "field": "TLT",
-      "status": "CLOSED",
-      "reason": "Friday regular close"
+      "field": "WTI",
+      "status": "LIVE",
+      "reason": "Wednesday vs vendor close"
     },
     {
-      "field": "SHY",
-      "status": "CLOSED",
-      "reason": "Friday regular close"
+      "field": "BRENT",
+      "status": "LIVE",
+      "reason": "Wednesday vs vendor close"
     },
     {
       "field": "EURJPY",
       "status": "LIVE",
-      "reason": "Monday vs Sunday UTC FX close"
+      "reason": "Wednesday vs Tuesday UTC"
     },
     {
       "field": "AUDJPY",
       "status": "LIVE",
-      "reason": "Monday vs Sunday UTC FX close"
+      "reason": "Wednesday vs Tuesday UTC"
+    },
+    {
+      "field": "TLT",
+      "status": "CLOSED",
+      "reason": "Tuesday regular close"
+    },
+    {
+      "field": "SHY",
+      "status": "CLOSED",
+      "reason": "Tuesday regular close"
     },
     {
       "field": "SPX",
       "status": "CLOSED",
-      "reason": "Friday regular close vs Thursday"
+      "reason": "Tuesday regular close vs Monday"
     },
     {
       "field": "NDX",
       "status": "CLOSED",
-      "reason": "Friday regular close vs Thursday"
+      "reason": "Tuesday regular close vs Monday"
     },
     {
       "field": "DJI",
       "status": "CLOSED",
-      "reason": "Friday regular close vs Thursday"
+      "reason": "Tuesday regular close vs Monday"
     },
     {
       "field": "SOX",
       "status": "CLOSED",
-      "reason": "Friday regular close vs Thursday"
+      "reason": "Tuesday regular close vs Monday"
     },
     {
       "field": "VIX",
       "status": "CLOSED",
-      "reason": "Friday regular close vs Thursday"
+      "reason": "Tuesday regular close vs Monday"
     },
     {
       "field": "BTC",
       "status": "CLOSED",
-      "reason": "Completed Sunday UTC day; not spot"
+      "reason": "Tuesday UTC bar, not spot"
     },
     {
       "field": "US2Y",
       "status": "CLOSED",
-      "reason": "Dec 10 official yield, not Monday spot"
+      "reason": "Dec 14 official observation; not current trading"
     },
     {
       "field": "US5Y",
       "status": "CLOSED",
-      "reason": "Dec 10 official yield, not Monday spot"
+      "reason": "Dec 14 official observation; not current trading"
     },
     {
       "field": "US10Y",
       "status": "CLOSED",
-      "reason": "Dec 10 official yield, not Monday spot"
+      "reason": "Dec 14 official observation; not current trading"
     },
     {
       "field": "US30Y",
       "status": "CLOSED",
-      "reason": "Dec 10 official yield, not Monday spot"
+      "reason": "Dec 14 official observation; not current trading"
     }
   ]
 }
