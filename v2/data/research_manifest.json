@@ -1,33 +1,45 @@
 {
-  "as_of": "2026-12-16T11:08:23.131489+00:00",
+  "as_of": "2026-12-18T11:09:01.548419+00:00",
   "sources": [
     {
-      "name": "China\u2019s foreign ministry: dinner readout",
-      "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261216_12080827.html"
+      "name": "Micron: fiscal Q1 results",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
     },
     {
-      "name": "UK ONS: November inflation",
-      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+      "name": "Micron: demand outlook",
+      "url": "https://investors.micron.com/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf"
     },
     {
-      "name": "Dow Jones: Asia",
-      "url": "https://www.morningstar.com/news/dow-jones/20261216810/asian-stocks-mixed-as-investors-weigh-feds-next-move-update"
+      "name": "Nike: quarterly results",
+      "url": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results"
     },
     {
-      "name": "BLS: producer prices",
-      "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+      "name": "Bank of Japan: policy statement",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
     },
     {
-      "name": "Jabil: reporting schedule",
-      "url": "https://investors.jabil.com/news/news-details/2026/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set/default.aspx"
+      "name": "Reuters: overnight Asia",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/?link_source=ta_bluesky_link"
     },
     {
-      "name": "MillerKnoll: results timing",
-      "url": "https://news.millerknoll.com/2026-11-18-MillerKnoll-Schedules-Second-Quarter-Fiscal-Year-2027-Conference-Call-and-Webcast"
+      "name": "Reuters: chip stocks",
+      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
     },
     {
-      "name": "ATFX: retail sales consensus",
-      "url": "https://www.atfx.com/en/analysis/market-news/20261216-daily-market-highlight"
+      "name": "Darden: earnings schedule",
+      "url": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-release-fiscal-2027-second-quarter-results"
+    },
+    {
+      "name": "Carnival: earnings call",
+      "url": "https://www.carnivalcorp.com/event/fourth-quarter-2026-earnings/"
+    },
+    {
+      "name": "Winnebago: results call",
+      "url": "https://www.winnebagoind.com/investors"
+    },
+    {
+      "name": "Fed: balance sheet",
+      "url": "https://www.federalreserve.gov/releases/h41/current/"
     },
     {
       "name": "CME: equity roll dates",

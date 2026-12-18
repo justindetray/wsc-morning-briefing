@@ -1,6 +1,6 @@
 {
-  "build_started": "2026-12-16T11:08:23.131489+00:00",
-  "edition": "Wednesday premarket",
+  "build_started": "2026-12-18T11:09:01.548419+00:00",
+  "edition": "Friday premarket",
   "degraded_count": 0,
   "fields": [
     {
@@ -16,102 +16,102 @@
     {
       "field": "YM",
       "status": "LIVE",
-      "reason": "Wednesday vs vendor close"
+      "reason": "Friday vs vendor close"
     },
     {
       "field": "RTY",
       "status": "LIVE",
-      "reason": "Wednesday vs vendor close"
+      "reason": "Friday vs vendor close"
     },
     {
       "field": "DXY",
       "status": "LIVE",
-      "reason": "Wednesday vs vendor close"
+      "reason": "Friday vs vendor close"
     },
     {
       "field": "GOLD",
       "status": "LIVE",
-      "reason": "Wednesday vs vendor close"
+      "reason": "Friday vs vendor close"
     },
     {
       "field": "WTI",
       "status": "LIVE",
-      "reason": "Wednesday vs vendor close"
+      "reason": "Friday vs vendor close"
     },
     {
       "field": "BRENT",
       "status": "LIVE",
-      "reason": "Wednesday vs vendor close"
+      "reason": "Friday vs vendor close"
     },
     {
       "field": "EURJPY",
       "status": "LIVE",
-      "reason": "Wednesday vs Tuesday UTC"
+      "reason": "Friday vs Thursday UTC"
     },
     {
       "field": "AUDJPY",
       "status": "LIVE",
-      "reason": "Wednesday vs Tuesday UTC"
+      "reason": "Friday vs Thursday UTC"
     },
     {
       "field": "TLT",
       "status": "CLOSED",
-      "reason": "Tuesday regular close"
+      "reason": "Thursday regular close"
     },
     {
       "field": "SHY",
       "status": "CLOSED",
-      "reason": "Tuesday regular close"
+      "reason": "Thursday regular close"
     },
     {
       "field": "SPX",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "NDX",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "DJI",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "SOX",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "VIX",
       "status": "CLOSED",
-      "reason": "Tuesday regular close vs Monday"
+      "reason": "Thursday regular close vs Wednesday"
     },
     {
       "field": "BTC",
       "status": "CLOSED",
-      "reason": "Tuesday UTC bar, not spot"
+      "reason": "Thursday UTC bar, not spot"
     },
     {
       "field": "US2Y",
       "status": "CLOSED",
-      "reason": "Dec 14 official observation; not current trading"
+      "reason": "Dec 16 official observation; not current trading"
     },
     {
       "field": "US5Y",
       "status": "CLOSED",
-      "reason": "Dec 14 official observation; not current trading"
+      "reason": "Dec 16 official observation; not current trading"
     },
     {
       "field": "US10Y",
       "status": "CLOSED",
-      "reason": "Dec 14 official observation; not current trading"
+      "reason": "Dec 16 official observation; not current trading"
     },
     {
       "field": "US30Y",
       "status": "CLOSED",
-      "reason": "Dec 14 official observation; not current trading"
+      "reason": "Dec 16 official observation; not current trading"
     }
   ]
 }
