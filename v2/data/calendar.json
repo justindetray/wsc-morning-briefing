@@ -1,66 +1,17 @@
 {
-  "last_curated": "2026-12-18",
+  "last_curated": "2026-12-19",
   "macro": [
     {
-      "date": "2026-12-18",
-      "time_et": "10:00",
-      "event": "University of Michigan consumer sentiment, final",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-18",
-      "time_et": "10:00",
-      "event": "BLS: November state employment and unemployment",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-18",
-      "time_et": "10:00",
-      "event": "BLS: work experience of the population, 2025",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-18",
-      "time_et": "10:00",
-      "event": "Carnival fourth-quarter earnings call",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "time_et": "11:00",
-      "event": "Michelle Bowman: supervision and regulation panel",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-18",
-      "time_et": "12:45",
-      "event": "New York Fed Staff Nowcast",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-18",
-      "time_et": "13:00",
-      "event": "Fed commercial paper",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-18",
-      "time_et": "16:15",
-      "event": "Fed H.8 bank balance sheets and H.15 interest rates",
+      "event": "New York Fed labor market survey",
       "note": "",
       "importance": "medium"
     },
     {
       "date": "2026-12-21",
-      "time_et": "11:00",
-      "event": "New York Fed SCE Labor Market Survey",
+      "time_et": "11:30",
+      "event": "13- and 26-week Treasury bill bids close",
       "note": "",
       "importance": "medium"
     },
@@ -77,24 +28,21 @@
       "event": "Consumer confidence and Richmond Fed manufacturing",
       "note": "",
       "importance": "medium"
-    }
-  ],
-  "earnings": [
-    {
-      "date": "2026-12-18",
-      "name": "Darden Restaurants",
-      "ticker": "DRI",
-      "session": "pre-market",
-      "time_et": "BMO",
-      "note": "8:30 a.m. ET call"
     },
     {
-      "date": "2026-12-18",
-      "name": "Winnebago",
-      "ticker": "WGO",
-      "session": "pre-market",
-      "time_et": "BMO",
-      "note": "10 a.m. ET call"
+      "date": "2026-12-23",
+      "time_et": "08:30",
+      "event": "GDP third estimate, personal income, PCE prices and durable goods",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-23",
+      "time_et": "10:00",
+      "event": "New home sales",
+      "note": "",
+      "importance": "medium"
     }
-  ]
+  ],
+  "earnings": []
 }

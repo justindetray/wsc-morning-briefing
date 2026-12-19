@@ -1,117 +1,117 @@
 {
-  "build_started": "2026-12-18T11:09:01.548419+00:00",
-  "edition": "Friday premarket",
+  "build_started": "2026-12-19T11:09:20.263811+00:00",
+  "edition": "Saturday",
   "degraded_count": 0,
   "fields": [
     {
       "field": "ES",
-      "status": "LIVE",
-      "reason": "Reference matches March CME settlement"
+      "status": "CLOSED",
+      "reason": "Friday daily bar vs Thursday; not spot"
     },
     {
       "field": "NQ",
-      "status": "LIVE",
-      "reason": "Reference matches March CME settlement"
+      "status": "CLOSED",
+      "reason": "Friday daily bar vs Thursday; not spot"
     },
     {
       "field": "YM",
-      "status": "LIVE",
-      "reason": "Friday vs vendor close"
+      "status": "CLOSED",
+      "reason": "Friday daily bar vs Thursday; not spot"
     },
     {
       "field": "RTY",
-      "status": "LIVE",
-      "reason": "Friday vs vendor close"
+      "status": "CLOSED",
+      "reason": "Friday daily bar vs Thursday; not spot"
     },
     {
       "field": "DXY",
-      "status": "LIVE",
-      "reason": "Friday vs vendor close"
-    },
-    {
-      "field": "GOLD",
-      "status": "LIVE",
-      "reason": "Friday vs vendor close"
+      "status": "CLOSED",
+      "reason": "Friday daily bar vs Thursday; not spot"
     },
     {
       "field": "WTI",
-      "status": "LIVE",
-      "reason": "Friday vs vendor close"
+      "status": "CLOSED",
+      "reason": "Friday daily bar vs Thursday; not spot"
     },
     {
       "field": "BRENT",
-      "status": "LIVE",
-      "reason": "Friday vs vendor close"
+      "status": "CLOSED",
+      "reason": "Friday daily bar vs Thursday; not spot"
     },
     {
-      "field": "EURJPY",
-      "status": "LIVE",
-      "reason": "Friday vs Thursday UTC"
-    },
-    {
-      "field": "AUDJPY",
-      "status": "LIVE",
-      "reason": "Friday vs Thursday UTC"
+      "field": "GOLD",
+      "status": "CLOSED",
+      "reason": "Friday daily bar vs Thursday; not spot"
     },
     {
       "field": "TLT",
       "status": "CLOSED",
-      "reason": "Thursday regular close"
+      "reason": "Friday vs adjusted reference"
     },
     {
       "field": "SHY",
       "status": "CLOSED",
-      "reason": "Thursday regular close"
+      "reason": "Friday vs adjusted reference"
     },
     {
       "field": "SPX",
       "status": "CLOSED",
-      "reason": "Thursday regular close vs Wednesday"
+      "reason": "Friday cash close vs Thursday"
     },
     {
       "field": "NDX",
       "status": "CLOSED",
-      "reason": "Thursday regular close vs Wednesday"
+      "reason": "Friday cash close vs Thursday"
     },
     {
       "field": "DJI",
       "status": "CLOSED",
-      "reason": "Thursday regular close vs Wednesday"
+      "reason": "Friday cash close vs Thursday"
     },
     {
       "field": "SOX",
       "status": "CLOSED",
-      "reason": "Thursday regular close vs Wednesday"
+      "reason": "Friday cash close vs Thursday"
     },
     {
       "field": "VIX",
       "status": "CLOSED",
-      "reason": "Thursday regular close vs Wednesday"
+      "reason": "Friday cash close vs Thursday"
+    },
+    {
+      "field": "EURJPY",
+      "status": "CLOSED",
+      "reason": "Friday UTC close, not Saturday spot"
+    },
+    {
+      "field": "AUDJPY",
+      "status": "CLOSED",
+      "reason": "Friday UTC close, not Saturday spot"
     },
     {
       "field": "BTC",
       "status": "CLOSED",
-      "reason": "Thursday UTC bar, not spot"
+      "reason": "Friday UTC close, not Saturday spot"
     },
     {
       "field": "US2Y",
       "status": "CLOSED",
-      "reason": "Dec 16 official observation; not current trading"
+      "reason": "December 18 official yield"
     },
     {
       "field": "US5Y",
       "status": "CLOSED",
-      "reason": "Dec 16 official observation; not current trading"
+      "reason": "December 18 official yield"
     },
     {
       "field": "US10Y",
       "status": "CLOSED",
-      "reason": "Dec 16 official observation; not current trading"
+      "reason": "December 18 official yield"
     },
     {
       "field": "US30Y",
       "status": "CLOSED",
-      "reason": "Dec 16 official observation; not current trading"
+      "reason": "December 18 official yield"
     }
   ]
 }
