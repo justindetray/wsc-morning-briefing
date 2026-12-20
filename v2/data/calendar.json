@@ -1,5 +1,5 @@
 {
-  "last_curated": "2026-12-19",
+  "last_curated": "2026-12-20",
   "macro": [
     {
       "date": "2026-12-21",
@@ -42,7 +42,37 @@
       "event": "New home sales",
       "note": "",
       "importance": "medium"
+    },
+    {
+      "date": "2026-12-24",
+      "time_et": "08:30",
+      "event": "Initial jobless claims",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-24",
+      "time_et": "12:45",
+      "event": "New York Fed Staff Nowcast",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-24",
+      "time_et": "13:00",
+      "event": "NYSE early close",
+      "note": "",
+      "importance": "medium"
     }
   ],
-  "earnings": []
+  "earnings": [
+    {
+      "date": "2026-12-22",
+      "ticker": "PAYX",
+      "name": "Paychex",
+      "session": "pre-market",
+      "time_et": "BMO",
+      "note": "9:30 a.m. ET call"
+    }
+  ]
 }

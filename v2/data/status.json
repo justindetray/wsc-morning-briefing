@@ -1,6 +1,6 @@
 {
-  "build_started": "2026-12-19T11:09:20.263811+00:00",
-  "edition": "Saturday",
+  "build_started": "2026-12-20T11:08:23.659686+00:00",
+  "edition": "Sunday",
   "degraded_count": 0,
   "fields": [
     {
@@ -16,7 +16,7 @@
     {
       "field": "YM",
       "status": "CLOSED",
-      "reason": "Friday daily bar vs Thursday; not spot"
+      "reason": "Revised Friday daily bar vs Thursday"
     },
     {
       "field": "RTY",
@@ -41,7 +41,7 @@
     {
       "field": "GOLD",
       "status": "CLOSED",
-      "reason": "Friday daily bar vs Thursday; not spot"
+      "reason": "Revised Friday daily bar vs Thursday"
     },
     {
       "field": "TLT",
@@ -81,17 +81,17 @@
     {
       "field": "EURJPY",
       "status": "CLOSED",
-      "reason": "Friday UTC close, not Saturday spot"
+      "reason": "Friday UTC close"
     },
     {
       "field": "AUDJPY",
       "status": "CLOSED",
-      "reason": "Friday UTC close, not Saturday spot"
+      "reason": "Friday UTC close"
     },
     {
       "field": "BTC",
       "status": "CLOSED",
-      "reason": "Friday UTC close, not Saturday spot"
+      "reason": "Saturday UTC close, not Sunday spot"
     },
     {
       "field": "US2Y",

@@ -1,17 +1,29 @@
 {
-  "as_of": "2026-12-19T11:09:20.263811+00:00",
+  "as_of": "2026-12-20T11:08:23.659686+00:00",
   "sources": [
     {
-      "name": "Seoul Economic Daily: chip investment plans",
-      "url": "https://en.sedaily.com/politics/2026/12/19/korea-counters-trump-trade-deficit-push-with-177-billion"
+      "name": "Reuters: gallium shipments",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/china-records-first-shipment-gallium-us-2023"
     },
     {
-      "name": "Aju Press: post-summit briefing",
-      "url": "https://www.ajupress.com//view/20261219135527286"
+      "name": "AP: Black Sea shipping",
+      "url": "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"
     },
     {
-      "name": "Reuters: China chip export discussions",
-      "url": "https://www.charlotteobserver.com/news/nation-world/national/article318632617.html"
+      "name": "Reuters: copper imports",
+      "url": "https://www.reuters.com/markets/commodities/china-taps-more-copper-concentrate-russia-even-total-imports-fall-2026-12-20/"
+    },
+    {
+      "name": "BEA: release dates",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "name": "NYSE: holiday hours",
+      "url": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
+      "name": "Paychex: earnings date",
+      "url": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
     },
     {
       "name": "New York Fed: staff nowcast",
