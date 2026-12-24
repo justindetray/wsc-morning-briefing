@@ -1,40 +1,50 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-24",
   "items": [
     {
-      "label": "NY Fed Q4 growth estimate",
-      "value": "3.0%",
-      "note": "December 18 staff nowcast, not reported GDP"
-    },
-    {
       "label": "10-year less 2-year yield",
-      "value": "18 bp",
-      "note": "Friday curve"
+      "value": "17 bp",
+      "note": "December 23 curve"
     },
     {
-      "label": "January quarter-point hike",
-      "value": "82.7%",
-      "note": "Friday CME settlement vs 85.0% Thursday"
+      "label": "Fed target range",
+      "value": "4.00% to 4.25%",
+      "note": "December 9 decision"
+    },
+    {
+      "label": "PCE inflation",
+      "value": "3.8%",
+      "note": "November year over year; core 3.4%"
+    },
+    {
+      "label": "Real consumer spending",
+      "value": "+0.3%",
+      "note": "November vs October; prior \u22120.1%"
+    },
+    {
+      "label": "Initial claims",
+      "value": "181,000",
+      "note": "Week ended Dec 19, unchanged; released Dec 23"
     },
     {
       "label": "2-year Treasury",
-      "value": "4.81%",
-      "note": "December 18 official observation"
+      "value": "4.86%",
+      "note": "December 23 official observation"
     },
     {
       "label": "5-year Treasury",
-      "value": "4.82%",
-      "note": "December 18 official observation"
+      "value": "4.87%",
+      "note": "December 23 official observation"
     },
     {
       "label": "10-year Treasury",
-      "value": "4.98%",
-      "note": "December 18 official observation"
+      "value": "5.03%",
+      "note": "December 23 official observation"
     },
     {
       "label": "30-year Treasury",
-      "value": "5.37%",
-      "note": "December 18 official observation"
+      "value": "5.42%",
+      "note": "December 23 official observation"
     }
   ]
 }

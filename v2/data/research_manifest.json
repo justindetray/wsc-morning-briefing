@@ -1,33 +1,49 @@
 {
-  "as_of": "2026-12-20T11:08:23.659686+00:00",
+  "as_of": "2026-12-24T11:08:44.936853+00:00",
   "sources": [
     {
-      "name": "Reuters: gallium shipments",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/china-records-first-shipment-gallium-us-2023"
+      "name": "AP: China confirms extension",
+      "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
     },
     {
-      "name": "AP: Black Sea shipping",
-      "url": "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+      "name": "Reuters: chip restrictions",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
     },
     {
-      "name": "Reuters: copper imports",
-      "url": "https://www.reuters.com/markets/commodities/china-taps-more-copper-concentrate-russia-even-total-imports-fall-2026-12-20/"
+      "name": "Reuters: Europe",
+      "url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/"
     },
     {
-      "name": "BEA: release dates",
-      "url": "https://www.bea.gov/news/schedule"
+      "name": "Reuters: Saudi interception",
+      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/"
+    },
+    {
+      "name": "BEA: November PCE",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "name": "Labor Department: weekly claims",
+      "url": "https://www.dol.gov/ui/data.pdf"
+    },
+    {
+      "name": "Reuters: PCE estimates",
+      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+    },
+    {
+      "name": "CME: equity futures settlements",
+      "url": "https://www.cmegroup.com/daily_bulletin/current/Section11_Equity_And_Index_Futures.pdf"
+    },
+    {
+      "name": "EUR/JPY",
+      "url": "https://tradingeconomics.com/euro-area/currency"
+    },
+    {
+      "name": "AUD/JPY",
+      "url": "https://tradingeconomics.com/australia/currency"
     },
     {
       "name": "NYSE: holiday hours",
       "url": "https://www.nyse.com/markets/hours-calendars"
-    },
-    {
-      "name": "Paychex: earnings date",
-      "url": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
-    },
-    {
-      "name": "New York Fed: staff nowcast",
-      "url": "https://www.newyorkfed.org/research/amec"
     },
     {
       "name": "Treasury: daily yield curve",
@@ -40,10 +56,6 @@
     {
       "name": "New York Fed: calendar",
       "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
-    },
-    {
-      "name": "BLS: calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
       "name": "TreasuryDirect: auctions",

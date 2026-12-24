@@ -1,52 +1,24 @@
 {
-  "last_curated": "2026-12-20",
+  "last_curated": "2026-12-24",
   "macro": [
     {
-      "date": "2026-12-21",
-      "time_et": "11:00",
-      "event": "New York Fed labor market survey",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-21",
-      "time_et": "11:30",
-      "event": "13- and 26-week Treasury bill bids close",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-22",
-      "time_et": "08:30",
-      "event": "Philadelphia Fed nonmanufacturing survey",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "time_et": "10:00",
-      "event": "Consumer confidence and Richmond Fed manufacturing",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-23",
-      "time_et": "08:30",
-      "event": "GDP third estimate, personal income, PCE prices and durable goods",
-      "note": "",
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-23",
-      "time_et": "10:00",
-      "event": "New home sales",
+      "event": "Treasury bids close: $90B of 4-week bills and $95B of 8-week bills",
       "note": "",
       "importance": "medium"
     },
     {
       "date": "2026-12-24",
-      "time_et": "08:30",
-      "event": "Initial jobless claims",
+      "time_et": "10:00",
+      "event": "New York Fed Multivariate Core Trend inflation",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-24",
+      "time_et": "11:30",
+      "event": "Weekly Economic Index",
       "note": "",
       "importance": "medium"
     },
@@ -60,19 +32,31 @@
     {
       "date": "2026-12-24",
       "time_et": "13:00",
-      "event": "NYSE early close",
+      "event": "NYSE equity market closes early; eligible options close at 1:15 p.m.",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-25",
+      "time_et": "",
+      "event": "NYSE closed for Christmas",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-28",
+      "time_et": "10:30",
+      "event": "Dallas Fed manufacturing survey",
+      "note": "",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-28",
+      "time_et": "",
+      "event": "Federal Reserve Board statistical releases delayed from December 24 and 25",
       "note": "",
       "importance": "medium"
     }
   ],
-  "earnings": [
-    {
-      "date": "2026-12-22",
-      "ticker": "PAYX",
-      "name": "Paychex",
-      "session": "pre-market",
-      "time_et": "BMO",
-      "note": "9:30 a.m. ET call"
-    }
-  ]
+  "earnings": []
 }
